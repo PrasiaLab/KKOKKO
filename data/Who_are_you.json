@@ -1,8 +1,8 @@
 {
   "metadata": {
     "data_type": "overall_ranking",
-    "extracted_at": "2026-11-30T02:44:07+09:00",
-    "extracted_at_text": "2026-11-30 02:44:07",
+    "extracted_at": "2026-11-30T09:02:38+09:00",
+    "extracted_at_text": "2026-11-30 09:02:38",
     "timezone": "Asia/Seoul",
     "world_count": 50,
     "item_count": 5000,
@@ -25,10 +25,10 @@
       "world": "2-1",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R1",
-      "name": "마녀현진",
+      "name": "꿀알바",
       "level": 94,
       "grade": 26,
-      "class": "Enforcer",
+      "class": "AbyssRevenant",
       "guild": "치명적인",
       "ranking": 2
     },
@@ -36,10 +36,10 @@
       "world": "2-1",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R1",
-      "name": "꿀알바",
+      "name": "마녀현진",
       "level": 94,
       "grade": 26,
-      "class": "AbyssRevenant",
+      "class": "Enforcer",
       "guild": "치명적인",
       "ranking": 3
     },
@@ -168,34 +168,23 @@
       "world": "2-1",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R1",
-      "name": "사하구",
+      "name": "청각산",
       "level": 93,
       "grade": 25,
-      "class": "MirageBlade",
-      "guild": "미르",
+      "class": "IncenseArcher",
+      "guild": "치명적인",
       "ranking": 15
     },
     {
       "world": "2-1",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R1",
-      "name": "청각산",
-      "level": 93,
-      "grade": 25,
-      "class": "IncenseArcher",
-      "guild": "치명적인",
-      "ranking": 16
-    },
-    {
-      "world": "2-1",
-      "world_group_id": "LIVE_W02",
-      "world_id": "LIVE_W02_R1",
       "name": "치명적인생이회차",
-      "level": 92,
+      "level": 93,
       "grade": 24,
       "class": "IncenseArcher",
       "guild": "치명적인",
-      "ranking": 17
+      "ranking": 16
     },
     {
       "world": "2-1",
@@ -205,6 +194,17 @@
       "level": 92,
       "grade": 24,
       "class": "Enforcer",
+      "guild": "미르",
+      "ranking": 17
+    },
+    {
+      "world": "2-1",
+      "world_group_id": "LIVE_W02",
+      "world_id": "LIVE_W02_R1",
+      "name": "사하구",
+      "level": 92,
+      "grade": 25,
+      "class": "MirageBlade",
       "guild": "미르",
       "ranking": 18
     },
@@ -223,22 +223,22 @@
       "world": "2-1",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R1",
-      "name": "아현",
+      "name": "스티지스키",
       "level": 92,
       "grade": 24,
-      "class": "SolarSentinel",
-      "guild": "미르",
+      "class": "WildWarrior",
+      "guild": "멸공",
       "ranking": 20
     },
     {
       "world": "2-1",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R1",
-      "name": "스티지스키",
+      "name": "아현",
       "level": 92,
       "grade": 24,
-      "class": "WildWarrior",
-      "guild": "멸공",
+      "class": "SolarSentinel",
+      "guild": "미르",
       "ranking": 21
     },
     {
@@ -413,7 +413,7 @@
       "name": "타잔",
       "level": 92,
       "grade": 25,
-      "class": "WildWarrior",
+      "class": "Enforcer",
       "guild": "미르",
       "ranking": 37
     },
@@ -542,22 +542,22 @@
       "world": "2-1",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R1",
-      "name": "화초",
+      "name": "읏짜",
       "level": 91,
-      "grade": 25,
-      "class": "IncenseArcher",
-      "guild": "도나쓰",
+      "grade": 24,
+      "class": "WildWarrior",
+      "guild": "미르",
       "ranking": 49
     },
     {
       "world": "2-1",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R1",
-      "name": "읏짜",
+      "name": "화초",
       "level": 91,
-      "grade": 24,
-      "class": "WildWarrior",
-      "guild": "미르",
+      "grade": 25,
+      "class": "IncenseArcher",
+      "guild": "도나쓰",
       "ranking": 50
     },
     {
@@ -664,7 +664,7 @@
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R1",
       "name": "주모의주걱",
-      "level": 90,
+      "level": 91,
       "grade": 21,
       "class": "IncenseArcher",
       "guild": "미르",
@@ -927,12 +927,23 @@
       "world": "2-1",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R1",
+      "name": "laybee",
+      "level": 89,
+      "grade": 23,
+      "class": "RuneScribe",
+      "guild": "미르",
+      "ranking": 84
+    },
+    {
+      "world": "2-1",
+      "world_group_id": "LIVE_W02",
+      "world_id": "LIVE_W02_R1",
       "name": "이상민",
       "level": 89,
       "grade": 22,
       "class": "IncenseArcher",
       "guild": "미르",
-      "ranking": 84
+      "ranking": 85
     },
     {
       "world": "2-1",
@@ -943,7 +954,7 @@
       "grade": 24,
       "class": "Enforcer",
       "guild": "카르페디엠",
-      "ranking": 85
+      "ranking": 86
     },
     {
       "world": "2-1",
@@ -952,17 +963,6 @@
       "name": "호도리",
       "level": 88,
       "grade": 21,
-      "class": "RuneScribe",
-      "guild": "미르",
-      "ranking": 86
-    },
-    {
-      "world": "2-1",
-      "world_group_id": "LIVE_W02",
-      "world_id": "LIVE_W02_R1",
-      "name": "laybee",
-      "level": 88,
-      "grade": 23,
       "class": "RuneScribe",
       "guild": "미르",
       "ranking": 87
@@ -1037,22 +1037,22 @@
       "world": "2-1",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R1",
-      "name": "우우우",
+      "name": "에필로그",
       "level": 88,
-      "grade": 21,
-      "class": "RuneScribe",
-      "guild": "도나쓰",
+      "grade": 24,
+      "class": "Enforcer",
+      "guild": "카르페디엠",
       "ranking": 94
     },
     {
       "world": "2-1",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R1",
-      "name": "에필로그",
+      "name": "우우우",
       "level": 88,
-      "grade": 24,
-      "class": "Enforcer",
-      "guild": "카르페디엠",
+      "grade": 21,
+      "class": "RuneScribe",
+      "guild": "도나쓰",
       "ranking": 95
     },
     {
@@ -1873,22 +1873,22 @@
       "world": "2-2",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R2",
-      "name": "콘초",
+      "name": "목캔디",
       "level": 84,
-      "grade": 19,
-      "class": "RuneScribe",
-      "guild": "크라운제과",
+      "grade": 20,
+      "class": "AbyssRevenant",
+      "guild": "미라클",
       "ranking": 70
     },
     {
       "world": "2-2",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R2",
-      "name": "목캔디",
+      "name": "콘초",
       "level": 84,
-      "grade": 20,
-      "class": "AbyssRevenant",
-      "guild": "미라클",
+      "grade": 19,
+      "class": "RuneScribe",
+      "guild": "크라운제과",
       "ranking": 71
     },
     {
@@ -1906,12 +1906,23 @@
       "world": "2-2",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R2",
+      "name": "익하",
+      "level": 84,
+      "grade": 21,
+      "class": "Enforcer",
+      "guild": "미라클",
+      "ranking": 73
+    },
+    {
+      "world": "2-2",
+      "world_group_id": "LIVE_W02",
+      "world_id": "LIVE_W02_R2",
       "name": "이올린팬드래건",
       "level": 84,
       "grade": 21,
       "class": "IncenseArcher",
       "guild": "창세기전",
-      "ranking": 73
+      "ranking": 74
     },
     {
       "world": "2-2",
@@ -1922,17 +1933,6 @@
       "grade": 20,
       "class": "IncenseArcher",
       "guild": "창세기전",
-      "ranking": 74
-    },
-    {
-      "world": "2-2",
-      "world_group_id": "LIVE_W02",
-      "world_id": "LIVE_W02_R2",
-      "name": "익하",
-      "level": 84,
-      "grade": 21,
-      "class": "Enforcer",
-      "guild": "미라클",
       "ranking": 75
     },
     {
@@ -2060,22 +2060,22 @@
       "world": "2-2",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R2",
-      "name": "핑퐁",
+      "name": "전설의바다",
       "level": 84,
       "grade": 19,
-      "class": "RuneScribe",
-      "guild": "인연",
+      "class": "AbyssRevenant",
+      "guild": "태양쭌",
       "ranking": 87
     },
     {
       "world": "2-2",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R2",
-      "name": "전설의바다",
+      "name": "핑퐁",
       "level": 84,
       "grade": 19,
-      "class": "AbyssRevenant",
-      "guild": "태양쭌",
+      "class": "RuneScribe",
+      "guild": "인연",
       "ranking": 88
     },
     {
@@ -3105,22 +3105,22 @@
       "world": "2-3",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R3",
-      "name": "비지",
+      "name": "갤럭시울트라",
       "level": 81,
-      "grade": 17,
-      "class": "SolarSentinel",
-      "guild": null,
+      "grade": 15,
+      "class": "MirageBlade",
+      "guild": "고구려",
       "ranking": 82
     },
     {
       "world": "2-3",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R3",
-      "name": "갤럭시울트라",
+      "name": "비지",
       "level": 81,
-      "grade": 15,
-      "class": "MirageBlade",
-      "guild": "고구려",
+      "grade": 17,
+      "class": "SolarSentinel",
+      "guild": null,
       "ranking": 83
     },
     {
@@ -3416,7 +3416,7 @@
       "name": "광명신도시",
       "level": 93,
       "grade": 26,
-      "class": "IncenseArcher",
+      "class": "RuneScribe",
       "guild": "내일은없다",
       "ranking": 10
     },
@@ -3446,10 +3446,10 @@
       "world": "2-4",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R4",
-      "name": "백화요란",
+      "name": "효모",
       "level": 93,
-      "grade": 26,
-      "class": "RuneScribe",
+      "grade": 25,
+      "class": "WildWarrior",
       "guild": "오브",
       "ranking": 13
     },
@@ -3457,23 +3457,12 @@
       "world": "2-4",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R4",
-      "name": "효모",
-      "level": 93,
-      "grade": 25,
-      "class": "WildWarrior",
-      "guild": "오브",
-      "ranking": 14
-    },
-    {
-      "world": "2-4",
-      "world_group_id": "LIVE_W02",
-      "world_id": "LIVE_W02_R4",
-      "name": "터져볼래상큼하게",
+      "name": "백화요란",
       "level": 93,
       "grade": 26,
-      "class": "WildWarrior",
+      "class": "RuneScribe",
       "guild": "오브",
-      "ranking": 15
+      "ranking": 14
     },
     {
       "world": "2-4",
@@ -3484,6 +3473,17 @@
       "grade": 26,
       "class": "IncenseArcher",
       "guild": "내일은없다",
+      "ranking": 15
+    },
+    {
+      "world": "2-4",
+      "world_group_id": "LIVE_W02",
+      "world_id": "LIVE_W02_R4",
+      "name": "터져볼래상큼하게",
+      "level": 93,
+      "grade": 26,
+      "class": "WildWarrior",
+      "guild": "오브",
       "ranking": 16
     },
     {
@@ -3578,10 +3578,10 @@
       "world": "2-4",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R4",
-      "name": "주향",
+      "name": "갓소향",
       "level": 92,
       "grade": 26,
-      "class": "IncenseArcher",
+      "class": "Enforcer",
       "guild": "오브",
       "ranking": 25
     },
@@ -3589,10 +3589,10 @@
       "world": "2-4",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R4",
-      "name": "갓소향",
+      "name": "주향",
       "level": 92,
       "grade": 26,
-      "class": "Enforcer",
+      "class": "IncenseArcher",
       "guild": "오브",
       "ranking": 26
     },
@@ -3974,22 +3974,22 @@
       "world": "2-4",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R4",
-      "name": "북극곰",
+      "name": "불코끼리",
       "level": 90,
-      "grade": 23,
-      "class": "IncenseArcher",
-      "guild": "백곰",
+      "grade": 25,
+      "class": "SolarSentinel",
+      "guild": "오브",
       "ranking": 61
     },
     {
       "world": "2-4",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R4",
-      "name": "불코끼리",
+      "name": "북극곰",
       "level": 90,
-      "grade": 25,
-      "class": "SolarSentinel",
-      "guild": "오브",
+      "grade": 23,
+      "class": "IncenseArcher",
+      "guild": "백곰",
       "ranking": 62
     },
     {
@@ -4623,22 +4623,22 @@
       "world": "2-5",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R5",
-      "name": "리마인",
+      "name": "귀염뽀짝산적",
       "level": 94,
-      "grade": 25,
-      "class": "AbyssRevenant",
-      "guild": "착하게살자",
+      "grade": 26,
+      "class": "WildWarrior",
+      "guild": "TheGold",
       "ranking": 20
     },
     {
       "world": "2-5",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R5",
-      "name": "귀염뽀짝산적",
+      "name": "리마인",
       "level": 94,
-      "grade": 26,
-      "class": "WildWarrior",
-      "guild": "TheGold",
+      "grade": 25,
+      "class": "AbyssRevenant",
+      "guild": "착하게살자",
       "ranking": 21
     },
     {
@@ -4758,7 +4758,7 @@
       "name": "칼라",
       "level": 93,
       "grade": 26,
-      "class": "Enforcer",
+      "class": "AbyssRevenant",
       "guild": "TheBlack",
       "ranking": 32
     },
@@ -4832,22 +4832,22 @@
       "world": "2-5",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R5",
-      "name": "검은고양이",
+      "name": "덕구형",
       "level": 93,
       "grade": 26,
-      "class": "RuneScribe",
-      "guild": "착하게살자",
+      "class": "Enforcer",
+      "guild": "TheBlack",
       "ranking": 39
     },
     {
       "world": "2-5",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R5",
-      "name": "덕구형",
+      "name": "검은고양이",
       "level": 93,
       "grade": 26,
-      "class": "Enforcer",
-      "guild": "TheBlack",
+      "class": "RuneScribe",
+      "guild": "착하게살자",
       "ranking": 40
     },
     {
@@ -5041,22 +5041,22 @@
       "world": "2-5",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R5",
-      "name": "안녕하세요킥입니다",
+      "name": "득득득득득득득득득춘",
       "level": 93,
-      "grade": 26,
-      "class": "MirageBlade",
-      "guild": "TheGold",
+      "grade": 24,
+      "class": "RuneScribe",
+      "guild": "착하게살자",
       "ranking": 58
     },
     {
       "world": "2-5",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R5",
-      "name": "득득득득득득득득득춘",
+      "name": "안녕하세요킥입니다",
       "level": 93,
-      "grade": 24,
-      "class": "RuneScribe",
-      "guild": "착하게살자",
+      "grade": 26,
+      "class": "MirageBlade",
+      "guild": "TheGold",
       "ranking": 59
     },
     {
@@ -5218,7 +5218,7 @@
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R5",
       "name": "뻡꾸형",
-      "level": 92,
+      "level": 93,
       "grade": 25,
       "class": "RuneScribe",
       "guild": "TheBlack",
@@ -5338,12 +5338,23 @@
       "world": "2-5",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R5",
+      "name": "짱아형",
+      "level": 92,
+      "grade": 26,
+      "class": "RuneScribe",
+      "guild": "TheBlack",
+      "ranking": 85
+    },
+    {
+      "world": "2-5",
+      "world_group_id": "LIVE_W02",
+      "world_id": "LIVE_W02_R5",
       "name": "김가을",
       "level": 92,
       "grade": 26,
       "class": "Enforcer",
       "guild": "착하게살자",
-      "ranking": 85
+      "ranking": 86
     },
     {
       "world": "2-5",
@@ -5354,17 +5365,6 @@
       "grade": 24,
       "class": "AbyssRevenant",
       "guild": "TheGold",
-      "ranking": 86
-    },
-    {
-      "world": "2-5",
-      "world_group_id": "LIVE_W02",
-      "world_id": "LIVE_W02_R5",
-      "name": "짱아형",
-      "level": 92,
-      "grade": 26,
-      "class": "RuneScribe",
-      "guild": "TheBlack",
       "ranking": 87
     },
     {
@@ -5481,22 +5481,22 @@
       "world": "2-5",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R5",
-      "name": "블리아",
+      "name": "카프",
       "level": 92,
-      "grade": 24,
+      "grade": 26,
       "class": "RuneScribe",
-      "guild": "TheBlack",
+      "guild": "TheGreen",
       "ranking": 98
     },
     {
       "world": "2-5",
       "world_group_id": "LIVE_W02",
       "world_id": "LIVE_W02_R5",
-      "name": "카프",
+      "name": "블리아",
       "level": 92,
-      "grade": 26,
+      "grade": 24,
       "class": "RuneScribe",
-      "guild": "TheGreen",
+      "guild": "TheBlack",
       "ranking": 99
     },
     {
@@ -5547,7 +5547,7 @@
       "world": "3-1",
       "world_group_id": "LIVE_W03",
       "world_id": "LIVE_W03_R1",
-      "name": "쌈뽕이",
+      "name": "생마",
       "level": 94,
       "grade": 26,
       "class": "WildWarrior",
@@ -5558,7 +5558,7 @@
       "world": "3-1",
       "world_group_id": "LIVE_W03",
       "world_id": "LIVE_W03_R1",
-      "name": "생마",
+      "name": "쌈뽕이",
       "level": 94,
       "grade": 26,
       "class": "WildWarrior",
@@ -5844,29 +5844,29 @@
       "world": "3-1",
       "world_group_id": "LIVE_W03",
       "world_id": "LIVE_W03_R1",
-      "name": "진만",
+      "name": "또러쓰",
       "level": 93,
       "grade": 26,
-      "class": "MirageBlade",
-      "guild": "북미깡깡",
+      "class": "WildWarrior",
+      "guild": "알파",
       "ranking": 31
     },
     {
       "world": "3-1",
       "world_group_id": "LIVE_W03",
       "world_id": "LIVE_W03_R1",
-      "name": "또러쓰",
+      "name": "진만",
       "level": 93,
       "grade": 26,
-      "class": "WildWarrior",
-      "guild": "알파",
+      "class": "MirageBlade",
+      "guild": "북미깡깡",
       "ranking": 32
     },
     {
       "world": "3-1",
       "world_group_id": "LIVE_W03",
       "world_id": "LIVE_W03_R1",
-      "name": "짱돌어때",
+      "name": "닌자형",
       "level": 93,
       "grade": 26,
       "class": "WildWarrior",
@@ -5877,7 +5877,7 @@
       "world": "3-1",
       "world_group_id": "LIVE_W03",
       "world_id": "LIVE_W03_R1",
-      "name": "닌자형",
+      "name": "짱돌어때",
       "level": 93,
       "grade": 26,
       "class": "WildWarrior",
@@ -5987,22 +5987,22 @@
       "world": "3-1",
       "world_group_id": "LIVE_W03",
       "world_id": "LIVE_W03_R1",
-      "name": "리치왕",
+      "name": "유리형",
       "level": 93,
-      "grade": 25,
-      "class": "RuneScribe",
-      "guild": "북미깡깡",
+      "grade": 26,
+      "class": "SolarSentinel",
+      "guild": "알파",
       "ranking": 44
     },
     {
       "world": "3-1",
       "world_group_id": "LIVE_W03",
       "world_id": "LIVE_W03_R1",
-      "name": "유리형",
+      "name": "리치왕",
       "level": 93,
-      "grade": 26,
-      "class": "SolarSentinel",
-      "guild": "알파",
+      "grade": 25,
+      "class": "RuneScribe",
+      "guild": "북미깡깡",
       "ranking": 45
     },
     {
@@ -6196,11 +6196,11 @@
       "world": "3-1",
       "world_group_id": "LIVE_W03",
       "world_id": "LIVE_W03_R1",
-      "name": "주먹형",
+      "name": "깡그리",
       "level": 93,
-      "grade": 26,
-      "class": "AbyssRevenant",
-      "guild": "베타",
+      "grade": 25,
+      "class": "IncenseArcher",
+      "guild": "북미깡깡",
       "ranking": 63
     },
     {
@@ -6229,11 +6229,11 @@
       "world": "3-1",
       "world_group_id": "LIVE_W03",
       "world_id": "LIVE_W03_R1",
-      "name": "깡그리",
+      "name": "주먹형",
       "level": 93,
-      "grade": 25,
-      "class": "IncenseArcher",
-      "guild": "북미깡깡",
+      "grade": 26,
+      "class": "AbyssRevenant",
+      "guild": "베타",
       "ranking": 66
     },
     {
@@ -6339,22 +6339,22 @@
       "world": "3-1",
       "world_group_id": "LIVE_W03",
       "world_id": "LIVE_W03_R1",
-      "name": "토실토실비둘기",
+      "name": "달빛형",
       "level": 93,
-      "grade": 25,
-      "class": "Enforcer",
-      "guild": "북깡미미",
+      "grade": 26,
+      "class": "IncenseArcher",
+      "guild": "알파",
       "ranking": 76
     },
     {
       "world": "3-1",
       "world_group_id": "LIVE_W03",
       "world_id": "LIVE_W03_R1",
-      "name": "달빛형",
+      "name": "토실토실비둘기",
       "level": 93,
-      "grade": 26,
-      "class": "IncenseArcher",
-      "guild": "알파",
+      "grade": 25,
+      "class": "Enforcer",
+      "guild": "북깡미미",
       "ranking": 77
     },
     {
@@ -6515,10 +6515,10 @@
       "world": "3-1",
       "world_group_id": "LIVE_W03",
       "world_id": "LIVE_W03_R1",
-      "name": "하까",
+      "name": "마유",
       "level": 93,
       "grade": 25,
-      "class": "RuneScribe",
+      "class": "MirageBlade",
       "guild": "알파",
       "ranking": 92
     },
@@ -6526,10 +6526,10 @@
       "world": "3-1",
       "world_group_id": "LIVE_W03",
       "world_id": "LIVE_W03_R1",
-      "name": "마유",
+      "name": "하까",
       "level": 93,
       "grade": 25,
-      "class": "MirageBlade",
+      "class": "RuneScribe",
       "guild": "알파",
       "ranking": 93
     },
@@ -6812,22 +6812,22 @@
       "world": "3-2",
       "world_group_id": "LIVE_W03",
       "world_id": "LIVE_W03_R2",
-      "name": "오만볼트",
+      "name": "아야어여오요우유으이",
       "level": 92,
-      "grade": 26,
-      "class": "MirageBlade",
-      "guild": "오만",
+      "grade": 25,
+      "class": "WildWarrior",
+      "guild": "가나다라",
       "ranking": 19
     },
     {
       "world": "3-2",
       "world_group_id": "LIVE_W03",
       "world_id": "LIVE_W03_R2",
-      "name": "아야어여오요우유으이",
+      "name": "오만볼트",
       "level": 92,
-      "grade": 25,
-      "class": "WildWarrior",
-      "guild": "가나다라",
+      "grade": 26,
+      "class": "MirageBlade",
+      "guild": "오만",
       "ranking": 20
     },
     {
@@ -7758,10 +7758,10 @@
       "world": "3-3",
       "world_group_id": "LIVE_W03",
       "world_id": "LIVE_W03_R3",
-      "name": "구웃",
+      "name": "니모",
       "level": 94,
       "grade": 26,
-      "class": "AbyssRevenant",
+      "class": "IncenseArcher",
       "guild": "아우름",
       "ranking": 5
     },
@@ -7769,10 +7769,10 @@
       "world": "3-3",
       "world_group_id": "LIVE_W03",
       "world_id": "LIVE_W03_R3",
-      "name": "니모",
+      "name": "구웃",
       "level": 94,
       "grade": 26,
-      "class": "IncenseArcher",
+      "class": "AbyssRevenant",
       "guild": "아우름",
       "ranking": 6
     },
@@ -8312,7 +8312,7 @@
       "level": 90,
       "grade": 24,
       "class": "IncenseArcher",
-      "guild": "방울",
+      "guild": null,
       "ranking": 55
     },
     {
@@ -8894,7 +8894,7 @@
       "name": "김토리",
       "level": 94,
       "grade": 26,
-      "class": "SolarSentinel",
+      "class": "WildWarrior",
       "guild": "ROLEX",
       "ranking": 8
     },
@@ -9177,10 +9177,10 @@
       "world": "3-4",
       "world_group_id": "LIVE_W03",
       "world_id": "LIVE_W03_R4",
-      "name": "스지",
+      "name": "자라나라모발공주",
       "level": 93,
-      "grade": 25,
-      "class": "RuneScribe",
+      "grade": 26,
+      "class": "WildWarrior",
       "guild": "FLEX",
       "ranking": 34
     },
@@ -9188,10 +9188,10 @@
       "world": "3-4",
       "world_group_id": "LIVE_W03",
       "world_id": "LIVE_W03_R4",
-      "name": "자라나라모발공주",
+      "name": "스지",
       "level": 93,
-      "grade": 26,
-      "class": "WildWarrior",
+      "grade": 25,
+      "class": "RuneScribe",
       "guild": "FLEX",
       "ranking": 35
     },
@@ -9309,23 +9309,12 @@
       "world": "3-4",
       "world_group_id": "LIVE_W03",
       "world_id": "LIVE_W03_R4",
-      "name": "만피좀비",
-      "level": 93,
-      "grade": 26,
-      "class": "RuneScribe",
-      "guild": "FLEX",
-      "ranking": 46
-    },
-    {
-      "world": "3-4",
-      "world_group_id": "LIVE_W03",
-      "world_id": "LIVE_W03_R4",
       "name": "참깨깨",
       "level": 93,
       "grade": 26,
       "class": "WildWarrior",
       "guild": "ROLEX",
-      "ranking": 47
+      "ranking": 46
     },
     {
       "world": "3-4",
@@ -9336,7 +9325,7 @@
       "grade": 26,
       "class": "IncenseArcher",
       "guild": "FLEX",
-      "ranking": 48
+      "ranking": 47
     },
     {
       "world": "3-4",
@@ -9347,7 +9336,7 @@
       "grade": 25,
       "class": "Enforcer",
       "guild": "ROLEX",
-      "ranking": 49
+      "ranking": 48
     },
     {
       "world": "3-4",
@@ -9358,7 +9347,7 @@
       "grade": 26,
       "class": "RuneScribe",
       "guild": "ROLEX",
-      "ranking": 50
+      "ranking": 49
     },
     {
       "world": "3-4",
@@ -9369,7 +9358,7 @@
       "grade": 24,
       "class": "Enforcer",
       "guild": "ROLEX",
-      "ranking": 51
+      "ranking": 50
     },
     {
       "world": "3-4",
@@ -9380,7 +9369,7 @@
       "grade": 25,
       "class": "RuneScribe",
       "guild": "ROLEX",
-      "ranking": 52
+      "ranking": 51
     },
     {
       "world": "3-4",
@@ -9389,6 +9378,17 @@
       "name": "캡틴",
       "level": 92,
       "grade": 24,
+      "class": "RuneScribe",
+      "guild": "FLEX",
+      "ranking": 52
+    },
+    {
+      "world": "3-4",
+      "world_group_id": "LIVE_W03",
+      "world_id": "LIVE_W03_R4",
+      "name": "만피좀비",
+      "level": 92,
+      "grade": 26,
       "class": "RuneScribe",
       "guild": "FLEX",
       "ranking": 53
@@ -10629,22 +10629,22 @@
       "world": "3-5",
       "world_group_id": "LIVE_W03",
       "world_id": "LIVE_W03_R5",
-      "name": "이뭉치",
+      "name": "프리깃",
       "level": 86,
-      "grade": 21,
-      "class": "Enforcer",
-      "guild": "Gold",
+      "grade": 20,
+      "class": "IncenseArcher",
+      "guild": "크롱",
       "ranking": 66
     },
     {
       "world": "3-5",
       "world_group_id": "LIVE_W03",
       "world_id": "LIVE_W03_R5",
-      "name": "프리깃",
+      "name": "이뭉치",
       "level": 86,
-      "grade": 20,
-      "class": "IncenseArcher",
-      "guild": "크롱",
+      "grade": 21,
+      "class": "Enforcer",
+      "guild": "Gold",
       "ranking": 67
     },
     {
@@ -11311,22 +11311,22 @@
       "world": "5-1",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R1",
-      "name": "asa",
+      "name": "제임스",
       "level": 86,
-      "grade": 19,
-      "class": "Enforcer",
-      "guild": "YB",
+      "grade": 20,
+      "class": "RuneScribe",
+      "guild": "처리천사",
       "ranking": 28
     },
     {
       "world": "5-1",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R1",
-      "name": "제임스",
+      "name": "asa",
       "level": 86,
-      "grade": 20,
-      "class": "RuneScribe",
-      "guild": "처리천사",
+      "grade": 19,
+      "class": "Enforcer",
+      "guild": "YB",
       "ranking": 29
     },
     {
@@ -11619,22 +11619,22 @@
       "world": "5-1",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R1",
-      "name": "하서로",
+      "name": "뱅뱅",
       "level": 83,
-      "grade": 18,
-      "class": "RuneScribe",
-      "guild": null,
+      "grade": 1,
+      "class": "Enforcer",
+      "guild": "문",
       "ranking": 56
     },
     {
       "world": "5-1",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R1",
-      "name": "뱅뱅",
+      "name": "하서로",
       "level": 83,
-      "grade": 1,
-      "class": "Enforcer",
-      "guild": "문",
+      "grade": 18,
+      "class": "RuneScribe",
+      "guild": null,
       "ranking": 57
     },
     {
@@ -12015,22 +12015,22 @@
       "world": "5-1",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R1",
-      "name": "윤서이",
+      "name": "브랄킹",
       "level": 81,
-      "grade": 15,
+      "grade": 17,
       "class": "IncenseArcher",
-      "guild": "캉사부홍사오대그릇면",
+      "guild": null,
       "ranking": 92
     },
     {
       "world": "5-1",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R1",
-      "name": "브랄킹",
+      "name": "윤서이",
       "level": 81,
-      "grade": 17,
+      "grade": 15,
       "class": "IncenseArcher",
-      "guild": null,
+      "guild": "캉사부홍사오대그릇면",
       "ranking": 93
     },
     {
@@ -12082,7 +12082,7 @@
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R1",
       "name": "나경",
-      "level": 80,
+      "level": 81,
       "grade": 17,
       "class": "Enforcer",
       "guild": "YB",
@@ -12411,22 +12411,22 @@
       "world": "5-2",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R2",
-      "name": "아이스쿠림",
+      "name": "스스",
       "level": 91,
-      "grade": 24,
-      "class": "Enforcer",
-      "guild": "AURA",
+      "grade": 23,
+      "class": "IncenseArcher",
+      "guild": "땡",
       "ranking": 28
     },
     {
       "world": "5-2",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R2",
-      "name": "스스",
+      "name": "아이스쿠림",
       "level": 91,
-      "grade": 23,
-      "class": "IncenseArcher",
-      "guild": "땡",
+      "grade": 24,
+      "class": "Enforcer",
+      "guild": "AURA",
       "ranking": 29
     },
     {
@@ -12554,10 +12554,10 @@
       "world": "5-2",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R2",
-      "name": "qwerqwer",
+      "name": "네네",
       "level": 90,
-      "grade": 21,
-      "class": "AbyssRevenant",
+      "grade": 23,
+      "class": "RuneScribe",
       "guild": "땡",
       "ranking": 41
     },
@@ -12565,10 +12565,10 @@
       "world": "5-2",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R2",
-      "name": "네네",
+      "name": "qwerqwer",
       "level": 90,
-      "grade": 23,
-      "class": "RuneScribe",
+      "grade": 21,
+      "class": "AbyssRevenant",
       "guild": "땡",
       "ranking": 42
     },
@@ -12742,7 +12742,7 @@
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R2",
       "name": "카아프",
-      "level": 89,
+      "level": 90,
       "grade": 23,
       "class": "Enforcer",
       "guild": "헤윰",
@@ -12961,12 +12961,23 @@
       "world": "5-2",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R2",
+      "name": "스파토이",
+      "level": 88,
+      "grade": 22,
+      "class": "MirageBlade",
+      "guild": "AURA",
+      "ranking": 78
+    },
+    {
+      "world": "5-2",
+      "world_group_id": "LIVE_W05",
+      "world_id": "LIVE_W05_R2",
       "name": "달려간다시골버스야",
       "level": 88,
       "grade": 22,
       "class": "Enforcer",
       "guild": "헤윰",
-      "ranking": 78
+      "ranking": 79
     },
     {
       "world": "5-2",
@@ -12977,7 +12988,7 @@
       "grade": 21,
       "class": "Enforcer",
       "guild": "AURA",
-      "ranking": 79
+      "ranking": 80
     },
     {
       "world": "5-2",
@@ -12988,17 +12999,6 @@
       "grade": 22,
       "class": "MirageBlade",
       "guild": "헤윰",
-      "ranking": 80
-    },
-    {
-      "world": "5-2",
-      "world_group_id": "LIVE_W05",
-      "world_id": "LIVE_W05_R2",
-      "name": "스파토이",
-      "level": 88,
-      "grade": 22,
-      "class": "RuneScribe",
-      "guild": "AURA",
       "ranking": 81
     },
     {
@@ -13082,22 +13082,22 @@
       "world": "5-2",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R2",
-      "name": "샹콤망고",
+      "name": "쟈키",
       "level": 87,
-      "grade": 20,
-      "class": "Enforcer",
-      "guild": "AURA",
+      "grade": 21,
+      "class": "RuneScribe",
+      "guild": "쟈키쟈키",
       "ranking": 89
     },
     {
       "world": "5-2",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R2",
-      "name": "쟈키",
+      "name": "샹콤망고",
       "level": 87,
-      "grade": 21,
-      "class": "RuneScribe",
-      "guild": "쟈키쟈키",
+      "grade": 20,
+      "class": "Enforcer",
+      "guild": "AURA",
       "ranking": 90
     },
     {
@@ -13667,7 +13667,7 @@
       "world_id": "LIVE_W05_R3",
       "name": "DEEP",
       "level": 88,
-      "grade": 21,
+      "grade": 22,
       "class": "MirageBlade",
       "guild": "울타리",
       "ranking": 42
@@ -14204,22 +14204,22 @@
       "world": "5-3",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R3",
-      "name": "이루디",
+      "name": "부장",
       "level": 83,
-      "grade": 17,
-      "class": "RuneScribe",
-      "guild": null,
+      "grade": 18,
+      "class": "Enforcer",
+      "guild": "울타리",
       "ranking": 91
     },
     {
       "world": "5-3",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R3",
-      "name": "부장",
+      "name": "이루디",
       "level": 83,
-      "grade": 18,
-      "class": "Enforcer",
-      "guild": "울타리",
+      "grade": 17,
+      "class": "RuneScribe",
+      "guild": null,
       "ranking": 92
     },
     {
@@ -14413,22 +14413,22 @@
       "world": "5-4",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R4",
-      "name": "마나랑",
+      "name": "곰탕이랑",
       "level": 94,
       "grade": 26,
-      "class": "Enforcer",
-      "guild": "방랑",
+      "class": "SolarSentinel",
+      "guild": "짤랑",
       "ranking": 10
     },
     {
       "world": "5-4",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R4",
-      "name": "곰탕이랑",
+      "name": "마나랑",
       "level": 94,
       "grade": 26,
-      "class": "SolarSentinel",
-      "guild": "짤랑",
+      "class": "Enforcer",
+      "guild": "방랑",
       "ranking": 11
     },
     {
@@ -14853,10 +14853,10 @@
       "world": "5-4",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R4",
-      "name": "키자루",
+      "name": "변해랑",
       "level": 93,
       "grade": 26,
-      "class": "Enforcer",
+      "class": "RuneScribe",
       "guild": "유랑",
       "ranking": 50
     },
@@ -14864,10 +14864,10 @@
       "world": "5-4",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R4",
-      "name": "변해랑",
+      "name": "키자루",
       "level": 93,
       "grade": 26,
-      "class": "RuneScribe",
+      "class": "Enforcer",
       "guild": "유랑",
       "ranking": 51
     },
@@ -14941,9 +14941,9 @@
       "world": "5-4",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R4",
-      "name": "유랑하는이끌이",
+      "name": "유랑주먹밥",
       "level": 93,
-      "grade": 25,
+      "grade": 26,
       "class": "IncenseArcher",
       "guild": "유랑",
       "ranking": 58
@@ -14952,9 +14952,9 @@
       "world": "5-4",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R4",
-      "name": "유랑주먹밥",
+      "name": "유랑하는이끌이",
       "level": 93,
-      "grade": 26,
+      "grade": 25,
       "class": "IncenseArcher",
       "guild": "유랑",
       "ranking": 59
@@ -15183,22 +15183,22 @@
       "world": "5-4",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R4",
-      "name": "네오",
+      "name": "너랑너랑",
       "level": 92,
       "grade": 24,
       "class": "RuneScribe",
-      "guild": "짤랑",
+      "guild": "유랑",
       "ranking": 80
     },
     {
       "world": "5-4",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R4",
-      "name": "너랑너랑",
+      "name": "네오",
       "level": 92,
       "grade": 24,
       "class": "RuneScribe",
-      "guild": "유랑",
+      "guild": "짤랑",
       "ranking": 81
     },
     {
@@ -15865,23 +15865,12 @@
       "world": "5-5",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R5",
-      "name": "안나수이",
-      "level": 92,
-      "grade": 24,
-      "class": "AbyssRevenant",
-      "guild": "브랜드",
-      "ranking": 42
-    },
-    {
-      "world": "5-5",
-      "world_group_id": "LIVE_W05",
-      "world_id": "LIVE_W05_R5",
       "name": "말랑완두",
       "level": 92,
       "grade": 25,
       "class": "IncenseArcher",
       "guild": "리센느",
-      "ranking": 43
+      "ranking": 42
     },
     {
       "world": "5-5",
@@ -15891,6 +15880,17 @@
       "level": 92,
       "grade": 23,
       "class": "IncenseArcher",
+      "guild": "브랜드",
+      "ranking": 43
+    },
+    {
+      "world": "5-5",
+      "world_group_id": "LIVE_W05",
+      "world_id": "LIVE_W05_R5",
+      "name": "안나수이",
+      "level": 92,
+      "grade": 24,
+      "class": "AbyssRevenant",
       "guild": "브랜드",
       "ranking": 44
     },
@@ -16041,11 +16041,11 @@
       "world": "5-5",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R5",
-      "name": "투썸",
+      "name": "UN",
       "level": 91,
       "grade": 24,
-      "class": "Enforcer",
-      "guild": "킹덤",
+      "class": "AbyssRevenant",
+      "guild": "브랜드",
       "ranking": 58
     },
     {
@@ -16063,22 +16063,22 @@
       "world": "5-5",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R5",
-      "name": "구름",
+      "name": "투썸",
       "level": 91,
       "grade": 24,
-      "class": "MirageBlade",
-      "guild": "천사",
+      "class": "Enforcer",
+      "guild": "킹덤",
       "ranking": 60
     },
     {
       "world": "5-5",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R5",
-      "name": "UN",
+      "name": "구름",
       "level": 91,
       "grade": 24,
-      "class": "AbyssRevenant",
-      "guild": "브랜드",
+      "class": "MirageBlade",
+      "guild": "천사",
       "ranking": 61
     },
     {
@@ -16272,10 +16272,10 @@
       "world": "5-5",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R5",
-      "name": "스크럽대디",
+      "name": "부두아",
       "level": 90,
-      "grade": 24,
-      "class": "Enforcer",
+      "grade": 23,
+      "class": "SolarSentinel",
       "guild": "브랜드",
       "ranking": 79
     },
@@ -16294,10 +16294,10 @@
       "world": "5-5",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R5",
-      "name": "부두아",
+      "name": "스크럽대디",
       "level": 90,
-      "grade": 23,
-      "class": "SolarSentinel",
+      "grade": 24,
+      "class": "Enforcer",
       "guild": "브랜드",
       "ranking": 81
     },
@@ -16349,22 +16349,22 @@
       "world": "5-5",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R5",
-      "name": "멎쟁이왕자",
+      "name": "푸링",
       "level": 90,
       "grade": 23,
-      "class": "Enforcer",
-      "guild": null,
+      "class": "RuneScribe",
+      "guild": "화랑",
       "ranking": 86
     },
     {
       "world": "5-5",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R5",
-      "name": "푸링",
+      "name": "멎쟁이왕자",
       "level": 90,
       "grade": 23,
-      "class": "RuneScribe",
-      "guild": "화랑",
+      "class": "Enforcer",
+      "guild": null,
       "ranking": 87
     },
     {
@@ -16415,12 +16415,23 @@
       "world": "5-5",
       "world_group_id": "LIVE_W05",
       "world_id": "LIVE_W05_R5",
+      "name": "TANK",
+      "level": 89,
+      "grade": 23,
+      "class": "RuneScribe",
+      "guild": "킹덤",
+      "ranking": 92
+    },
+    {
+      "world": "5-5",
+      "world_group_id": "LIVE_W05",
+      "world_id": "LIVE_W05_R5",
       "name": "티미",
       "level": 89,
       "grade": 22,
       "class": "RuneScribe",
       "guild": "브랜드",
-      "ranking": 92
+      "ranking": 93
     },
     {
       "world": "5-5",
@@ -16431,40 +16442,7 @@
       "grade": 22,
       "class": "Enforcer",
       "guild": "킹덤",
-      "ranking": 93
-    },
-    {
-      "world": "5-5",
-      "world_group_id": "LIVE_W05",
-      "world_id": "LIVE_W05_R5",
-      "name": "몽블랑",
-      "level": 89,
-      "grade": 24,
-      "class": "Enforcer",
-      "guild": "브랜드",
       "ranking": 94
-    },
-    {
-      "world": "5-5",
-      "world_group_id": "LIVE_W05",
-      "world_id": "LIVE_W05_R5",
-      "name": "TANK",
-      "level": 89,
-      "grade": 23,
-      "class": "RuneScribe",
-      "guild": "킹덤",
-      "ranking": 95
-    },
-    {
-      "world": "5-5",
-      "world_group_id": "LIVE_W05",
-      "world_id": "LIVE_W05_R5",
-      "name": "월레스",
-      "level": 89,
-      "grade": 22,
-      "class": "IncenseArcher",
-      "guild": "화랑",
-      "ranking": 96
     },
     {
       "world": "5-5",
@@ -16475,7 +16453,7 @@
       "grade": 22,
       "class": "Enforcer",
       "guild": "화랑",
-      "ranking": 97
+      "ranking": 95
     },
     {
       "world": "5-5",
@@ -16486,7 +16464,7 @@
       "grade": 22,
       "class": "Enforcer",
       "guild": "브랜드",
-      "ranking": 98
+      "ranking": 96
     },
     {
       "world": "5-5",
@@ -16495,6 +16473,28 @@
       "name": "운무",
       "level": 89,
       "grade": 23,
+      "class": "Enforcer",
+      "guild": "브랜드",
+      "ranking": 97
+    },
+    {
+      "world": "5-5",
+      "world_group_id": "LIVE_W05",
+      "world_id": "LIVE_W05_R5",
+      "name": "월레스",
+      "level": 89,
+      "grade": 22,
+      "class": "IncenseArcher",
+      "guild": "화랑",
+      "ranking": 98
+    },
+    {
+      "world": "5-5",
+      "world_group_id": "LIVE_W05",
+      "world_id": "LIVE_W05_R5",
+      "name": "몽블랑",
+      "level": 89,
+      "grade": 24,
       "class": "Enforcer",
       "guild": "브랜드",
       "ranking": 99
@@ -16679,22 +16679,22 @@
       "world": "8-1",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R1",
-      "name": "아오",
+      "name": "타호",
       "level": 89,
-      "grade": 23,
-      "class": "Enforcer",
-      "guild": "원피스",
+      "grade": 22,
+      "class": "IncenseArcher",
+      "guild": "뚝섬",
       "ranking": 16
     },
     {
       "world": "8-1",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R1",
-      "name": "타호",
+      "name": "아오",
       "level": 89,
-      "grade": 22,
-      "class": "IncenseArcher",
-      "guild": "뚝섬",
+      "grade": 23,
+      "class": "Enforcer",
+      "guild": "원피스",
       "ranking": 17
     },
     {
@@ -16778,10 +16778,10 @@
       "world": "8-1",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R1",
-      "name": "장구봉",
+      "name": "어시스트",
       "level": 87,
-      "grade": 21,
-      "class": "MirageBlade",
+      "grade": 22,
+      "class": "Enforcer",
       "guild": "고스톱",
       "ranking": 25
     },
@@ -16789,23 +16789,12 @@
       "world": "8-1",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R1",
-      "name": "어시스트",
+      "name": "장구봉",
       "level": 87,
-      "grade": 22,
-      "class": "Enforcer",
+      "grade": 21,
+      "class": "MirageBlade",
       "guild": "고스톱",
       "ranking": 26
-    },
-    {
-      "world": "8-1",
-      "world_group_id": "LIVE_W08",
-      "world_id": "LIVE_W08_R1",
-      "name": "츄자롱",
-      "level": 87,
-      "grade": 22,
-      "class": "RuneScribe",
-      "guild": null,
-      "ranking": 27
     },
     {
       "world": "8-1",
@@ -16816,6 +16805,17 @@
       "grade": 21,
       "class": "IncenseArcher",
       "guild": "고스톱",
+      "ranking": 27
+    },
+    {
+      "world": "8-1",
+      "world_group_id": "LIVE_W08",
+      "world_id": "LIVE_W08_R1",
+      "name": "츄자롱",
+      "level": 87,
+      "grade": 22,
+      "class": "RuneScribe",
+      "guild": null,
       "ranking": 28
     },
     {
@@ -16866,12 +16866,23 @@
       "world": "8-1",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R1",
+      "name": "쿠팡이츠",
+      "level": 86,
+      "grade": 20,
+      "class": "AbyssRevenant",
+      "guild": "고스톱",
+      "ranking": 33
+    },
+    {
+      "world": "8-1",
+      "world_group_id": "LIVE_W08",
+      "world_id": "LIVE_W08_R1",
       "name": "청설모",
       "level": 86,
       "grade": 21,
       "class": "IncenseArcher",
       "guild": "고스톱",
-      "ranking": 33
+      "ranking": 34
     },
     {
       "world": "8-1",
@@ -16882,7 +16893,7 @@
       "grade": 20,
       "class": "SolarSentinel",
       "guild": "고스톱",
-      "ranking": 34
+      "ranking": 35
     },
     {
       "world": "8-1",
@@ -16892,17 +16903,6 @@
       "level": 86,
       "grade": 18,
       "class": "IncenseArcher",
-      "guild": "고스톱",
-      "ranking": 35
-    },
-    {
-      "world": "8-1",
-      "world_group_id": "LIVE_W08",
-      "world_id": "LIVE_W08_R1",
-      "name": "쿠팡이츠",
-      "level": 86,
-      "grade": 20,
-      "class": "AbyssRevenant",
       "guild": "고스톱",
       "ranking": 36
     },
@@ -17053,22 +17053,22 @@
       "world": "8-1",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R1",
-      "name": "너만몰르는",
+      "name": "skckoo",
       "level": 84,
       "grade": 19,
-      "class": "MirageBlade",
-      "guild": "신중한미소",
+      "class": "IncenseArcher",
+      "guild": "다모아다모여",
       "ranking": 50
     },
     {
       "world": "8-1",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R1",
-      "name": "skckoo",
+      "name": "너만몰르는",
       "level": 84,
       "grade": 19,
-      "class": "IncenseArcher",
-      "guild": "다모아다모여",
+      "class": "MirageBlade",
+      "guild": "신중한미소",
       "ranking": 51
     },
     {
@@ -17878,22 +17878,22 @@
       "world": "8-2",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R2",
-      "name": "깨동",
+      "name": "라이드",
       "level": 93,
-      "grade": 26,
-      "class": "RuneScribe",
-      "guild": "혼돈",
+      "grade": 24,
+      "class": "IncenseArcher",
+      "guild": "홀리데이",
       "ranking": 25
     },
     {
       "world": "8-2",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R2",
-      "name": "라이드",
+      "name": "깨동",
       "level": 93,
-      "grade": 24,
-      "class": "IncenseArcher",
-      "guild": "홀리데이",
+      "grade": 26,
+      "class": "RuneScribe",
+      "guild": "혼돈",
       "ranking": 26
     },
     {
@@ -18186,22 +18186,22 @@
       "world": "8-2",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R2",
-      "name": "변사또",
+      "name": "여사형",
       "level": 91,
-      "grade": 24,
+      "grade": 26,
       "class": "RuneScribe",
-      "guild": "홀리데이",
+      "guild": "혼돈",
       "ranking": 53
     },
     {
       "world": "8-2",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R2",
-      "name": "여사형",
+      "name": "변사또",
       "level": 91,
-      "grade": 26,
+      "grade": 24,
       "class": "RuneScribe",
-      "guild": "혼돈",
+      "guild": "홀리데이",
       "ranking": 54
     },
     {
@@ -18296,9 +18296,9 @@
       "world": "8-2",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R2",
-      "name": "김준달",
+      "name": "작자미상",
       "level": 91,
-      "grade": 24,
+      "grade": 23,
       "class": "IncenseArcher",
       "guild": "혼돈",
       "ranking": 63
@@ -18307,9 +18307,9 @@
       "world": "8-2",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R2",
-      "name": "작자미상",
+      "name": "김준달",
       "level": 91,
-      "grade": 23,
+      "grade": 24,
       "class": "IncenseArcher",
       "guild": "혼돈",
       "ranking": 64
@@ -18527,34 +18527,23 @@
       "world": "8-2",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R2",
-      "name": "나쁜왕조현",
+      "name": "말숙",
       "level": 90,
       "grade": 22,
-      "class": "RuneScribe",
-      "guild": "홀리데이",
+      "class": "IncenseArcher",
+      "guild": "혼돈",
       "ranking": 84
     },
     {
       "world": "8-2",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R2",
-      "name": "말숙",
+      "name": "나쁜왕조현",
       "level": 90,
       "grade": 22,
-      "class": "IncenseArcher",
-      "guild": "혼돈",
+      "class": "RuneScribe",
+      "guild": "홀리데이",
       "ranking": 85
-    },
-    {
-      "world": "8-2",
-      "world_group_id": "LIVE_W08",
-      "world_id": "LIVE_W08_R2",
-      "name": "어으야",
-      "level": 90,
-      "grade": 23,
-      "class": "Enforcer",
-      "guild": "전설",
-      "ranking": 86
     },
     {
       "world": "8-2",
@@ -18565,6 +18554,17 @@
       "grade": 24,
       "class": "IncenseArcher",
       "guild": "혼돈",
+      "ranking": 86
+    },
+    {
+      "world": "8-2",
+      "world_group_id": "LIVE_W08",
+      "world_id": "LIVE_W08_R2",
+      "name": "어으야",
+      "level": 90,
+      "grade": 23,
+      "class": "Enforcer",
+      "guild": "전설",
       "ranking": 87
     },
     {
@@ -18593,22 +18593,22 @@
       "world": "8-2",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R2",
-      "name": "돼지갈비",
+      "name": "소림",
       "level": 90,
-      "grade": 23,
-      "class": "RuneScribe",
-      "guild": null,
+      "grade": 22,
+      "class": "IncenseArcher",
+      "guild": "휴일",
       "ranking": 90
     },
     {
       "world": "8-2",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R2",
-      "name": "소림",
+      "name": "돼지갈비",
       "level": 90,
-      "grade": 22,
-      "class": "IncenseArcher",
-      "guild": "휴일",
+      "grade": 23,
+      "class": "RuneScribe",
+      "guild": null,
       "ranking": 91
     },
     {
@@ -18894,7 +18894,7 @@
       "level": 88,
       "grade": 22,
       "class": "RuneScribe",
-      "guild": "시아",
+      "guild": null,
       "ranking": 17
     },
     {
@@ -19077,22 +19077,22 @@
       "world": "8-3",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R3",
-      "name": "황씨",
+      "name": "킹더랜드",
       "level": 86,
       "grade": 20,
-      "class": "MirageBlade",
-      "guild": "중립대학",
+      "class": "IncenseArcher",
+      "guild": "시아",
       "ranking": 34
     },
     {
       "world": "8-3",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R3",
-      "name": "킹더랜드",
+      "name": "황씨",
       "level": 86,
       "grade": 20,
-      "class": "IncenseArcher",
-      "guild": "시아",
+      "class": "MirageBlade",
+      "guild": "중립대학",
       "ranking": 35
     },
     {
@@ -19308,22 +19308,22 @@
       "world": "8-3",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R3",
-      "name": "현생으로",
+      "name": "커피우유",
       "level": 84,
-      "grade": 21,
-      "class": "RuneScribe",
-      "guild": null,
+      "grade": 17,
+      "class": "MirageBlade",
+      "guild": "시아",
       "ranking": 55
     },
     {
       "world": "8-3",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R3",
-      "name": "커피우유",
+      "name": "현생으로",
       "level": 84,
-      "grade": 17,
-      "class": "MirageBlade",
-      "guild": "시아",
+      "grade": 21,
+      "class": "RuneScribe",
+      "guild": null,
       "ranking": 56
     },
     {
@@ -19517,22 +19517,22 @@
       "world": "8-3",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R3",
-      "name": "마운자로",
+      "name": "얌얌",
       "level": 83,
-      "grade": 17,
-      "class": "RuneScribe",
-      "guild": "심해",
+      "grade": 19,
+      "class": "IncenseArcher",
+      "guild": "하늘",
       "ranking": 74
     },
     {
       "world": "8-3",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R3",
-      "name": "얌얌",
+      "name": "마운자로",
       "level": 83,
-      "grade": 19,
-      "class": "IncenseArcher",
-      "guild": "하늘",
+      "grade": 17,
+      "class": "RuneScribe",
+      "guild": "심해",
       "ranking": 75
     },
     {
@@ -20111,22 +20111,22 @@
       "world": "8-4",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R4",
-      "name": "카스라이트",
+      "name": "만년부장",
       "level": 92,
-      "grade": 24,
-      "class": "MirageBlade",
-      "guild": "교도소",
+      "grade": 26,
+      "class": "Enforcer",
+      "guild": "노리터",
       "ranking": 28
     },
     {
       "world": "8-4",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R4",
-      "name": "만년부장",
+      "name": "카스라이트",
       "level": 92,
-      "grade": 26,
-      "class": "Enforcer",
-      "guild": "노리터",
+      "grade": 24,
+      "class": "MirageBlade",
+      "guild": "교도소",
       "ranking": 29
     },
     {
@@ -20672,22 +20672,22 @@
       "world": "8-4",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R4",
-      "name": "슈퍼마리오",
+      "name": "거친횽아",
       "level": 89,
-      "grade": 23,
+      "grade": 22,
       "class": "Enforcer",
-      "guild": "교도소",
+      "guild": "프리아",
       "ranking": 79
     },
     {
       "world": "8-4",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R4",
-      "name": "거친횽아",
+      "name": "슈퍼마리오",
       "level": 89,
-      "grade": 22,
+      "grade": 23,
       "class": "Enforcer",
-      "guild": "프리아",
+      "guild": "교도소",
       "ranking": 80
     },
     {
@@ -20793,22 +20793,22 @@
       "world": "8-4",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R4",
-      "name": "두치상",
+      "name": "착한영치금",
       "level": 88,
       "grade": 22,
-      "class": "Enforcer",
-      "guild": null,
+      "class": "RuneScribe",
+      "guild": "교도소",
       "ranking": 90
     },
     {
       "world": "8-4",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R4",
-      "name": "착한영치금",
+      "name": "두치상",
       "level": 88,
       "grade": 22,
-      "class": "RuneScribe",
-      "guild": "교도소",
+      "class": "Enforcer",
+      "guild": null,
       "ranking": 91
     },
     {
@@ -21200,9 +21200,9 @@
       "world": "8-5",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R5",
-      "name": "링가링",
+      "name": "용뚱",
       "level": 92,
-      "grade": 24,
+      "grade": 25,
       "class": "IncenseArcher",
       "guild": "TheKing",
       "ranking": 27
@@ -21211,9 +21211,9 @@
       "world": "8-5",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R5",
-      "name": "용뚱",
+      "name": "링가링",
       "level": 92,
-      "grade": 25,
+      "grade": 24,
       "class": "IncenseArcher",
       "guild": "TheKing",
       "ranking": 28
@@ -21266,10 +21266,10 @@
       "world": "8-5",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R5",
-      "name": "술귀신취중진상대장",
+      "name": "눈깔은장식입니다",
       "level": 92,
-      "grade": 25,
-      "class": "RuneScribe",
+      "grade": 24,
+      "class": "IncenseArcher",
       "guild": "TheKing",
       "ranking": 33
     },
@@ -21277,10 +21277,10 @@
       "world": "8-5",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R5",
-      "name": "눈깔은장식입니다",
+      "name": "술귀신취중진상대장",
       "level": 92,
-      "grade": 24,
-      "class": "IncenseArcher",
+      "grade": 25,
+      "class": "RuneScribe",
       "guild": "TheKing",
       "ranking": 34
     },
@@ -21343,10 +21343,10 @@
       "world": "8-5",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R5",
-      "name": "킹신사",
+      "name": "까칠한",
       "level": 91,
       "grade": 24,
-      "class": "Enforcer",
+      "class": "SolarSentinel",
       "guild": "TheKing",
       "ranking": 40
     },
@@ -21354,10 +21354,10 @@
       "world": "8-5",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R5",
-      "name": "까칠한",
+      "name": "킹신사",
       "level": 91,
       "grade": 24,
-      "class": "SolarSentinel",
+      "class": "Enforcer",
       "guild": "TheKing",
       "ranking": 41
     },
@@ -21553,7 +21553,7 @@
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R5",
       "name": "꿈꾸던어른이되었나요",
-      "level": 89,
+      "level": 90,
       "grade": 24,
       "class": "RuneScribe",
       "guild": "TheKing",
@@ -21871,22 +21871,22 @@
       "world": "8-5",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R5",
-      "name": "코난멍때리는중",
+      "name": "대석궁",
       "level": 86,
-      "grade": 23,
-      "class": "RuneScribe",
-      "guild": "TheKing",
+      "grade": 20,
+      "class": "Enforcer",
+      "guild": null,
       "ranking": 88
     },
     {
       "world": "8-5",
       "world_group_id": "LIVE_W08",
       "world_id": "LIVE_W08_R5",
-      "name": "대석궁",
+      "name": "코난멍때리는중",
       "level": 86,
-      "grade": 20,
-      "class": "Enforcer",
-      "guild": null,
+      "grade": 23,
+      "class": "RuneScribe",
+      "guild": "TheKing",
       "ranking": 89
     },
     {
@@ -22685,22 +22685,22 @@
       "world": "10-1",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R1",
-      "name": "이자",
+      "name": "AnaKaE",
       "level": 85,
-      "grade": 21,
-      "class": "Enforcer",
-      "guild": "로맨틱",
+      "grade": 18,
+      "class": "IncenseArcher",
+      "guild": "편하게",
       "ranking": 62
     },
     {
       "world": "10-1",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R1",
-      "name": "AnaKaE",
+      "name": "이자",
       "level": 85,
-      "grade": 18,
-      "class": "IncenseArcher",
-      "guild": "편하게",
+      "grade": 21,
+      "class": "Enforcer",
+      "guild": "로맨틱",
       "ranking": 63
     },
     {
@@ -23279,7 +23279,7 @@
       "world": "10-2",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R2",
-      "name": "포네",
+      "name": "주드",
       "level": 89,
       "grade": 22,
       "class": "Enforcer",
@@ -23290,7 +23290,7 @@
       "world": "10-2",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R2",
-      "name": "주드",
+      "name": "포네",
       "level": 89,
       "grade": 22,
       "class": "Enforcer",
@@ -23455,9 +23455,9 @@
       "world": "10-2",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R2",
-      "name": "빛궁",
+      "name": "독자",
       "level": 88,
-      "grade": 23,
+      "grade": 22,
       "class": "AbyssRevenant",
       "guild": "중립무야호",
       "ranking": 32
@@ -23466,9 +23466,9 @@
       "world": "10-2",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R2",
-      "name": "독자",
+      "name": "빛궁",
       "level": 88,
-      "grade": 22,
+      "grade": 23,
       "class": "AbyssRevenant",
       "guild": "중립무야호",
       "ranking": 33
@@ -23521,22 +23521,22 @@
       "world": "10-2",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R2",
-      "name": "찹찹",
+      "name": "부캉이",
       "level": 87,
-      "grade": 21,
-      "class": "Enforcer",
-      "guild": "숙숙",
+      "grade": 22,
+      "class": "WildWarrior",
+      "guild": "중립무야호",
       "ranking": 38
     },
     {
       "world": "10-2",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R2",
-      "name": "부캉이",
+      "name": "찹찹",
       "level": 87,
-      "grade": 22,
-      "class": "WildWarrior",
-      "guild": "중립무야호",
+      "grade": 21,
+      "class": "Enforcer",
+      "guild": "숙숙",
       "ranking": 39
     },
     {
@@ -24665,22 +24665,22 @@
       "world": "10-3",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R3",
-      "name": "초코퍼지",
+      "name": "앙앙",
       "level": 86,
-      "grade": 21,
-      "class": "AbyssRevenant",
-      "guild": "베스킨라빈스31",
+      "grade": 20,
+      "class": "Enforcer",
+      "guild": "그대",
       "ranking": 42
     },
     {
       "world": "10-3",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R3",
-      "name": "앙앙",
+      "name": "초코퍼지",
       "level": 86,
-      "grade": 20,
-      "class": "Enforcer",
-      "guild": "그대",
+      "grade": 21,
+      "class": "AbyssRevenant",
+      "guild": "베스킨라빈스31",
       "ranking": 43
     },
     {
@@ -24808,23 +24808,12 @@
       "world": "10-3",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R3",
-      "name": "황족",
-      "level": 85,
-      "grade": 20,
-      "class": "Enforcer",
-      "guild": "그대",
-      "ranking": 55
-    },
-    {
-      "world": "10-3",
-      "world_group_id": "LIVE_W10",
-      "world_id": "LIVE_W10_R3",
       "name": "쿠르",
       "level": 85,
       "grade": 19,
       "class": "Enforcer",
       "guild": "패",
-      "ranking": 56
+      "ranking": 55
     },
     {
       "world": "10-3",
@@ -24835,18 +24824,18 @@
       "grade": 20,
       "class": "AbyssRevenant",
       "guild": "그대",
-      "ranking": 57
+      "ranking": 56
     },
     {
       "world": "10-3",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R3",
-      "name": "손자",
+      "name": "황족",
       "level": 85,
       "grade": 20,
-      "class": "IncenseArcher",
-      "guild": "더위사냥",
-      "ranking": 58
+      "class": "Enforcer",
+      "guild": "그대",
+      "ranking": 57
     },
     {
       "world": "10-3",
@@ -24857,6 +24846,17 @@
       "grade": 20,
       "class": "Enforcer",
       "guild": "어시스터",
+      "ranking": 58
+    },
+    {
+      "world": "10-3",
+      "world_group_id": "LIVE_W10",
+      "world_id": "LIVE_W10_R3",
+      "name": "손자",
+      "level": 85,
+      "grade": 20,
+      "class": "IncenseArcher",
+      "guild": "더위사냥",
       "ranking": 59
     },
     {
@@ -24907,22 +24907,22 @@
       "world": "10-3",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R3",
-      "name": "닭강정",
+      "name": "핏빛하루",
       "level": 85,
-      "grade": 20,
-      "class": "AbyssRevenant",
-      "guild": "풋내기모험단",
+      "grade": 19,
+      "class": "Enforcer",
+      "guild": "경비",
       "ranking": 64
     },
     {
       "world": "10-3",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R3",
-      "name": "핏빛하루",
+      "name": "닭강정",
       "level": 85,
-      "grade": 19,
-      "class": "Enforcer",
-      "guild": "경비",
+      "grade": 20,
+      "class": "AbyssRevenant",
+      "guild": "풋내기모험단",
       "ranking": 65
     },
     {
@@ -25017,22 +25017,22 @@
       "world": "10-3",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R3",
-      "name": "까페",
+      "name": "다반사",
       "level": 83,
-      "grade": 4,
-      "class": "SolarSentinel",
-      "guild": "더위사냥",
+      "grade": 19,
+      "class": "AbyssRevenant",
+      "guild": "경비",
       "ranking": 74
     },
     {
       "world": "10-3",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R3",
-      "name": "다반사",
+      "name": "까페",
       "level": 83,
-      "grade": 19,
-      "class": "AbyssRevenant",
-      "guild": "경비",
+      "grade": 4,
+      "class": "SolarSentinel",
+      "guild": "더위사냥",
       "ranking": 75
     },
     {
@@ -25116,9 +25116,9 @@
       "world": "10-3",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R3",
-      "name": "조수",
+      "name": "돗토리",
       "level": 83,
-      "grade": 18,
+      "grade": 15,
       "class": "Enforcer",
       "guild": "풋내기모험단",
       "ranking": 83
@@ -25127,9 +25127,9 @@
       "world": "10-3",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R3",
-      "name": "돗토리",
+      "name": "조수",
       "level": 83,
-      "grade": 15,
+      "grade": 18,
       "class": "Enforcer",
       "guild": "풋내기모험단",
       "ranking": 84
@@ -25534,12 +25534,23 @@
       "world": "10-4",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R4",
+      "name": "김대표",
+      "level": 93,
+      "grade": 24,
+      "class": "IncenseArcher",
+      "guild": "대기업",
+      "ranking": 21
+    },
+    {
+      "world": "10-4",
+      "world_group_id": "LIVE_W10",
+      "world_id": "LIVE_W10_R4",
       "name": "순자",
       "level": 93,
       "grade": 25,
       "class": "RuneScribe",
       "guild": "SK",
-      "ranking": 21
+      "ranking": 22
     },
     {
       "world": "10-4",
@@ -25550,17 +25561,6 @@
       "grade": 24,
       "class": "WildWarrior",
       "guild": "SK",
-      "ranking": 22
-    },
-    {
-      "world": "10-4",
-      "world_group_id": "LIVE_W10",
-      "world_id": "LIVE_W10_R4",
-      "name": "김대표",
-      "level": 93,
-      "grade": 24,
-      "class": "IncenseArcher",
-      "guild": "대기업",
       "ranking": 23
     },
     {
@@ -25611,12 +25611,23 @@
       "world": "10-4",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R4",
+      "name": "집행부",
+      "level": 93,
+      "grade": 25,
+      "class": "IncenseArcher",
+      "guild": "대기업",
+      "ranking": 28
+    },
+    {
+      "world": "10-4",
+      "world_group_id": "LIVE_W10",
+      "world_id": "LIVE_W10_R4",
       "name": "생강차",
       "level": 93,
       "grade": 26,
       "class": "MirageBlade",
       "guild": "SK",
-      "ranking": 28
+      "ranking": 29
     },
     {
       "world": "10-4",
@@ -25627,7 +25638,7 @@
       "grade": 24,
       "class": "Enforcer",
       "guild": "대기업",
-      "ranking": 29
+      "ranking": 30
     },
     {
       "world": "10-4",
@@ -25638,7 +25649,7 @@
       "grade": 25,
       "class": "WildWarrior",
       "guild": "SK",
-      "ranking": 30
+      "ranking": 31
     },
     {
       "world": "10-4",
@@ -25649,7 +25660,7 @@
       "grade": 26,
       "class": "SolarSentinel",
       "guild": "SK",
-      "ranking": 31
+      "ranking": 32
     },
     {
       "world": "10-4",
@@ -25660,7 +25671,7 @@
       "grade": 24,
       "class": "AbyssRevenant",
       "guild": "대기업",
-      "ranking": 32
+      "ranking": 33
     },
     {
       "world": "10-4",
@@ -25670,17 +25681,6 @@
       "level": 93,
       "grade": 24,
       "class": "RuneScribe",
-      "guild": "대기업",
-      "ranking": 33
-    },
-    {
-      "world": "10-4",
-      "world_group_id": "LIVE_W10",
-      "world_id": "LIVE_W10_R4",
-      "name": "집행부",
-      "level": 93,
-      "grade": 25,
-      "class": "IncenseArcher",
       "guild": "대기업",
       "ranking": 34
     },
@@ -25930,12 +25930,23 @@
       "world": "10-4",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R4",
+      "name": "방난",
+      "level": 92,
+      "grade": 24,
+      "class": "SolarSentinel",
+      "guild": "SK",
+      "ranking": 57
+    },
+    {
+      "world": "10-4",
+      "world_group_id": "LIVE_W10",
+      "world_id": "LIVE_W10_R4",
       "name": "달콤",
       "level": 92,
       "grade": 24,
       "class": "RuneScribe",
       "guild": "대기업",
-      "ranking": 57
+      "ranking": 58
     },
     {
       "world": "10-4",
@@ -25946,26 +25957,15 @@
       "grade": 24,
       "class": "MirageBlade",
       "guild": "SK",
-      "ranking": 58
-    },
-    {
-      "world": "10-4",
-      "world_group_id": "LIVE_W10",
-      "world_id": "LIVE_W10_R4",
-      "name": "슝슝이",
-      "level": 91,
-      "grade": 22,
-      "class": "SolarSentinel",
-      "guild": "SK",
       "ranking": 59
     },
     {
       "world": "10-4",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R4",
-      "name": "방난",
-      "level": 91,
-      "grade": 24,
+      "name": "슝슝이",
+      "level": 92,
+      "grade": 22,
       "class": "SolarSentinel",
       "guild": "SK",
       "ranking": 60
@@ -26535,22 +26535,22 @@
       "world": "10-5",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R5",
-      "name": "공유",
+      "name": "승구",
       "level": 93,
       "grade": 25,
-      "class": "RuneScribe",
-      "guild": "Galaxy",
+      "class": "AbyssRevenant",
+      "guild": "플라워",
       "ranking": 12
     },
     {
       "world": "10-5",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R5",
-      "name": "승구",
+      "name": "공유",
       "level": 93,
       "grade": 25,
-      "class": "AbyssRevenant",
-      "guild": "플라워",
+      "class": "RuneScribe",
+      "guild": "Galaxy",
       "ranking": 13
     },
     {
@@ -26722,10 +26722,10 @@
       "world": "10-5",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R5",
-      "name": "하늘다람쥐",
+      "name": "아카시아",
       "level": 91,
       "grade": 24,
-      "class": "IncenseArcher",
+      "class": "RuneScribe",
       "guild": "플라워",
       "ranking": 29
     },
@@ -26733,10 +26733,10 @@
       "world": "10-5",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R5",
-      "name": "아카시아",
+      "name": "하늘다람쥐",
       "level": 91,
       "grade": 24,
-      "class": "RuneScribe",
+      "class": "IncenseArcher",
       "guild": "플라워",
       "ranking": 30
     },
@@ -26943,7 +26943,7 @@
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R5",
       "name": "빡꾸",
-      "level": 89,
+      "level": 90,
       "grade": 23,
       "class": "MirageBlade",
       "guild": "쌀먹단",
@@ -27393,22 +27393,22 @@
       "world": "10-5",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R5",
-      "name": "아이르기아",
+      "name": "PEPE",
       "level": 86,
       "grade": 21,
-      "class": "SolarSentinel",
-      "guild": "루루루루",
+      "class": "AbyssRevenant",
+      "guild": "플라워",
       "ranking": 90
     },
     {
       "world": "10-5",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R5",
-      "name": "PEPE",
+      "name": "아이르기아",
       "level": 86,
       "grade": 21,
-      "class": "AbyssRevenant",
-      "guild": "플라워",
+      "class": "SolarSentinel",
+      "guild": "루루루루",
       "ranking": 91
     },
     {
@@ -27492,22 +27492,22 @@
       "world": "10-5",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R5",
-      "name": "킹콩",
+      "name": "유령부회장",
       "level": 86,
-      "grade": 21,
-      "class": "Enforcer",
-      "guild": "우쭈쭈",
+      "grade": 20,
+      "class": "RuneScribe",
+      "guild": "유령회원",
       "ranking": 99
     },
     {
       "world": "10-5",
       "world_group_id": "LIVE_W10",
       "world_id": "LIVE_W10_R5",
-      "name": "유령부회장",
+      "name": "킹콩",
       "level": 86,
-      "grade": 20,
-      "class": "RuneScribe",
-      "guild": "유령회원",
+      "grade": 21,
+      "class": "Enforcer",
+      "guild": "우쭈쭈",
       "ranking": 100
     },
     {
@@ -27833,22 +27833,22 @@
       "world": "11-1",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R1",
-      "name": "안스타",
+      "name": "물안경",
       "level": 93,
       "grade": 26,
-      "class": "RuneScribe",
-      "guild": "흑",
+      "class": "IncenseArcher",
+      "guild": "Kitty",
       "ranking": 30
     },
     {
       "world": "11-1",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R1",
-      "name": "물안경",
+      "name": "안스타",
       "level": 93,
       "grade": 26,
-      "class": "IncenseArcher",
-      "guild": "Kitty",
+      "class": "RuneScribe",
+      "guild": "흑",
       "ranking": 31
     },
     {
@@ -27943,22 +27943,22 @@
       "world": "11-1",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R1",
-      "name": "푸른별",
+      "name": "어른",
       "level": 93,
       "grade": 25,
-      "class": "AbyssRevenant",
-      "guild": "방재실",
+      "class": "Enforcer",
+      "guild": "언럭키",
       "ranking": 40
     },
     {
       "world": "11-1",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R1",
-      "name": "어른",
+      "name": "푸른별",
       "level": 93,
       "grade": 25,
-      "class": "Enforcer",
-      "guild": "언럭키",
+      "class": "AbyssRevenant",
+      "guild": "방재실",
       "ranking": 41
     },
     {
@@ -28009,22 +28009,22 @@
       "world": "11-1",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R1",
-      "name": "참격",
+      "name": "밤미니",
       "level": 93,
-      "grade": 25,
-      "class": "RuneScribe",
-      "guild": "흑",
+      "grade": 26,
+      "class": "MirageBlade",
+      "guild": "Kitty",
       "ranking": 46
     },
     {
       "world": "11-1",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R1",
-      "name": "밤미니",
+      "name": "참격",
       "level": 93,
-      "grade": 26,
-      "class": "MirageBlade",
-      "guild": "Kitty",
+      "grade": 25,
+      "class": "RuneScribe",
+      "guild": "흑",
       "ranking": 47
     },
     {
@@ -28042,22 +28042,22 @@
       "world": "11-1",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R1",
-      "name": "빽도",
+      "name": "팍팍키티",
       "level": 93,
-      "grade": 25,
+      "grade": 26,
       "class": "WildWarrior",
-      "guild": "언럭키",
+      "guild": "Kitty",
       "ranking": 49
     },
     {
       "world": "11-1",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R1",
-      "name": "팍팍키티",
+      "name": "빽도",
       "level": 93,
-      "grade": 26,
+      "grade": 25,
       "class": "WildWarrior",
-      "guild": "Kitty",
+      "guild": "언럭키",
       "ranking": 50
     },
     {
@@ -28075,22 +28075,22 @@
       "world": "11-1",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R1",
-      "name": "볼리",
+      "name": "드티",
       "level": 93,
       "grade": 26,
-      "class": "MirageBlade",
-      "guild": "Kitty",
+      "class": "WildWarrior",
+      "guild": "흑",
       "ranking": 52
     },
     {
       "world": "11-1",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R1",
-      "name": "드티",
+      "name": "볼리",
       "level": 93,
       "grade": 26,
-      "class": "WildWarrior",
-      "guild": "흑",
+      "class": "MirageBlade",
+      "guild": "Kitty",
       "ranking": 53
     },
     {
@@ -28119,10 +28119,10 @@
       "world": "11-1",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R1",
-      "name": "토요시",
+      "name": "무하",
       "level": 93,
       "grade": 26,
-      "class": "RuneScribe",
+      "class": "WildWarrior",
       "guild": "흑",
       "ranking": 56
     },
@@ -28130,10 +28130,10 @@
       "world": "11-1",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R1",
-      "name": "무하",
+      "name": "토요시",
       "level": 93,
       "grade": 26,
-      "class": "WildWarrior",
+      "class": "RuneScribe",
       "guild": "흑",
       "ranking": 57
     },
@@ -28262,22 +28262,22 @@
       "world": "11-1",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R1",
-      "name": "신호등",
+      "name": "텔미트",
       "level": 93,
-      "grade": 26,
-      "class": "SolarSentinel",
-      "guild": "언럭키",
+      "grade": 24,
+      "class": "IncenseArcher",
+      "guild": "Kitty",
       "ranking": 69
     },
     {
       "world": "11-1",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R1",
-      "name": "텔미트",
+      "name": "신호등",
       "level": 93,
-      "grade": 24,
-      "class": "IncenseArcher",
-      "guild": "Kitty",
+      "grade": 26,
+      "class": "SolarSentinel",
+      "guild": "언럭키",
       "ranking": 70
     },
     {
@@ -28493,22 +28493,22 @@
       "world": "11-1",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R1",
-      "name": "조이보이는회의중",
+      "name": "가챠",
       "level": 93,
       "grade": 26,
       "class": "RuneScribe",
-      "guild": "사이버펑크",
+      "guild": "언럭키",
       "ranking": 90
     },
     {
       "world": "11-1",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R1",
-      "name": "가챠",
+      "name": "조이보이는회의중",
       "level": 93,
       "grade": 26,
       "class": "RuneScribe",
-      "guild": "언럭키",
+      "guild": "사이버펑크",
       "ranking": 91
     },
     {
@@ -28537,23 +28537,12 @@
       "world": "11-1",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R1",
-      "name": "조풍석",
-      "level": 93,
-      "grade": 26,
-      "class": "SolarSentinel",
-      "guild": "흑",
-      "ranking": 94
-    },
-    {
-      "world": "11-1",
-      "world_group_id": "LIVE_W11",
-      "world_id": "LIVE_W11_R1",
       "name": "천사형",
       "level": 93,
       "grade": 24,
       "class": "IncenseArcher",
       "guild": "흑",
-      "ranking": 95
+      "ranking": 94
     },
     {
       "world": "11-1",
@@ -28564,7 +28553,7 @@
       "grade": 24,
       "class": "IncenseArcher",
       "guild": "홍",
-      "ranking": 96
+      "ranking": 95
     },
     {
       "world": "11-1",
@@ -28575,7 +28564,7 @@
       "grade": 25,
       "class": "Enforcer",
       "guild": "흑",
-      "ranking": 97
+      "ranking": 96
     },
     {
       "world": "11-1",
@@ -28586,6 +28575,17 @@
       "grade": 24,
       "class": "RuneScribe",
       "guild": "방재실",
+      "ranking": 97
+    },
+    {
+      "world": "11-1",
+      "world_group_id": "LIVE_W11",
+      "world_id": "LIVE_W11_R1",
+      "name": "공허",
+      "level": 93,
+      "grade": 25,
+      "class": "RuneScribe",
+      "guild": "사이버펑크",
       "ranking": 98
     },
     {
@@ -28603,11 +28603,11 @@
       "world": "11-1",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R1",
-      "name": "공허",
+      "name": "깜장콩",
       "level": 93,
       "grade": 25,
-      "class": "RuneScribe",
-      "guild": "사이버펑크",
+      "class": "IncenseArcher",
+      "guild": "Kitty",
       "ranking": 100
     },
     {
@@ -28680,10 +28680,10 @@
       "world": "11-2",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R2",
-      "name": "백야앙링",
+      "name": "포인트",
       "level": 94,
       "grade": 26,
-      "class": "IncenseArcher",
+      "class": "AbyssRevenant",
       "guild": "콩쥐",
       "ranking": 7
     },
@@ -28691,10 +28691,10 @@
       "world": "11-2",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R2",
-      "name": "포인트",
+      "name": "백야앙링",
       "level": 94,
       "grade": 26,
-      "class": "AbyssRevenant",
+      "class": "IncenseArcher",
       "guild": "콩쥐",
       "ranking": 8
     },
@@ -28758,7 +28758,7 @@
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R2",
       "name": "아리",
-      "level": 93,
+      "level": 94,
       "grade": 26,
       "class": "MirageBlade",
       "guild": "결사명X",
@@ -28790,22 +28790,22 @@
       "world": "11-2",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R2",
-      "name": "xxxyyyzzz",
+      "name": "광배",
       "level": 93,
       "grade": 26,
-      "class": "Enforcer",
-      "guild": "결사명X",
+      "class": "IncenseArcher",
+      "guild": "콩쥐",
       "ranking": 17
     },
     {
       "world": "11-2",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R2",
-      "name": "광배",
+      "name": "xxxyyyzzz",
       "level": 93,
       "grade": 26,
-      "class": "IncenseArcher",
-      "guild": "콩쥐",
+      "class": "Enforcer",
+      "guild": "결사명X",
       "ranking": 18
     },
     {
@@ -28900,22 +28900,22 @@
       "world": "11-2",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R2",
-      "name": "닷지",
+      "name": "엑스라지",
       "level": 93,
-      "grade": 25,
+      "grade": 26,
       "class": "IncenseArcher",
-      "guild": "콩쥐",
+      "guild": "결사명X",
       "ranking": 27
     },
     {
       "world": "11-2",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R2",
-      "name": "엑스라지",
+      "name": "닷지",
       "level": 93,
-      "grade": 26,
+      "grade": 25,
       "class": "IncenseArcher",
-      "guild": "결사명X",
+      "guild": "콩쥐",
       "ranking": 28
     },
     {
@@ -29098,23 +29098,12 @@
       "world": "11-2",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R2",
-      "name": "XXXXXXXX",
-      "level": 93,
-      "grade": 25,
-      "class": "Enforcer",
-      "guild": "결사명X",
-      "ranking": 45
-    },
-    {
-      "world": "11-2",
-      "world_group_id": "LIVE_W11",
-      "world_id": "LIVE_W11_R2",
       "name": "방방",
       "level": 93,
       "grade": 25,
       "class": "Enforcer",
       "guild": "콩쥐",
-      "ranking": 46
+      "ranking": 45
     },
     {
       "world": "11-2",
@@ -29125,7 +29114,7 @@
       "grade": 26,
       "class": "RuneScribe",
       "guild": "콩쥐",
-      "ranking": 47
+      "ranking": 46
     },
     {
       "world": "11-2",
@@ -29136,7 +29125,7 @@
       "grade": 25,
       "class": "IncenseArcher",
       "guild": "결사명X",
-      "ranking": 48
+      "ranking": 47
     },
     {
       "world": "11-2",
@@ -29147,7 +29136,7 @@
       "grade": 25,
       "class": "RuneScribe",
       "guild": "콩쥐",
-      "ranking": 49
+      "ranking": 48
     },
     {
       "world": "11-2",
@@ -29158,7 +29147,7 @@
       "grade": 25,
       "class": "AbyssRevenant",
       "guild": "밭쥐",
-      "ranking": 50
+      "ranking": 49
     },
     {
       "world": "11-2",
@@ -29169,7 +29158,7 @@
       "grade": 26,
       "class": "RuneScribe",
       "guild": "밭쥐",
-      "ranking": 51
+      "ranking": 50
     },
     {
       "world": "11-2",
@@ -29180,7 +29169,7 @@
       "grade": 26,
       "class": "RuneScribe",
       "guild": "콩쥐",
-      "ranking": 52
+      "ranking": 51
     },
     {
       "world": "11-2",
@@ -29191,7 +29180,7 @@
       "grade": 25,
       "class": "IncenseArcher",
       "guild": "밭쥐",
-      "ranking": 53
+      "ranking": 52
     },
     {
       "world": "11-2",
@@ -29202,7 +29191,7 @@
       "grade": 26,
       "class": "IncenseArcher",
       "guild": "결사명X",
-      "ranking": 54
+      "ranking": 53
     },
     {
       "world": "11-2",
@@ -29213,7 +29202,7 @@
       "grade": 26,
       "class": "RuneScribe",
       "guild": "콩쥐",
-      "ranking": 55
+      "ranking": 54
     },
     {
       "world": "11-2",
@@ -29224,7 +29213,7 @@
       "grade": 24,
       "class": "IncenseArcher",
       "guild": "결사명X",
-      "ranking": 56
+      "ranking": 55
     },
     {
       "world": "11-2",
@@ -29235,17 +29224,28 @@
       "grade": 26,
       "class": "Enforcer",
       "guild": "밭쥐",
+      "ranking": 56
+    },
+    {
+      "world": "11-2",
+      "world_group_id": "LIVE_W11",
+      "world_id": "LIVE_W11_R2",
+      "name": "XXXXXXXX",
+      "level": 93,
+      "grade": 25,
+      "class": "Enforcer",
+      "guild": "결사명X",
       "ranking": 57
     },
     {
       "world": "11-2",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R2",
-      "name": "신패",
+      "name": "꿀잠좀",
       "level": 92,
       "grade": 25,
-      "class": "MirageBlade",
-      "guild": "밭쥐",
+      "class": "IncenseArcher",
+      "guild": "결사명X",
       "ranking": 58
     },
     {
@@ -29263,11 +29263,11 @@
       "world": "11-2",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R2",
-      "name": "꿀잠좀",
+      "name": "신패",
       "level": 92,
       "grade": 25,
-      "class": "IncenseArcher",
-      "guild": "결사명X",
+      "class": "MirageBlade",
+      "guild": "밭쥐",
       "ranking": 60
     },
     {
@@ -29340,10 +29340,10 @@
       "world": "11-2",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R2",
-      "name": "파치",
+      "name": "캐치미",
       "level": 92,
       "grade": 26,
-      "class": "RuneScribe",
+      "class": "Enforcer",
       "guild": "콩쥐",
       "ranking": 67
     },
@@ -29351,10 +29351,10 @@
       "world": "11-2",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R2",
-      "name": "캐치미",
+      "name": "파치",
       "level": 92,
       "grade": 26,
-      "class": "Enforcer",
+      "class": "RuneScribe",
       "guild": "콩쥐",
       "ranking": 68
     },
@@ -29813,23 +29813,12 @@
       "world": "11-3",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R3",
-      "name": "트라우마",
-      "level": 90,
-      "grade": 24,
-      "class": "Enforcer",
-      "guild": "에스파다",
-      "ranking": 10
-    },
-    {
-      "world": "11-3",
-      "world_group_id": "LIVE_W11",
-      "world_id": "LIVE_W11_R3",
       "name": "허드마스터임",
       "level": 90,
       "grade": 22,
       "class": "AbyssRevenant",
       "guild": "그랜드마스터",
-      "ranking": 11
+      "ranking": 10
     },
     {
       "world": "11-3",
@@ -29840,7 +29829,7 @@
       "grade": 22,
       "class": "SolarSentinel",
       "guild": "HERO",
-      "ranking": 12
+      "ranking": 11
     },
     {
       "world": "11-3",
@@ -29851,6 +29840,17 @@
       "grade": 24,
       "class": "Enforcer",
       "guild": "HERO",
+      "ranking": 12
+    },
+    {
+      "world": "11-3",
+      "world_group_id": "LIVE_W11",
+      "world_id": "LIVE_W11_R3",
+      "name": "트라우마",
+      "level": 90,
+      "grade": 24,
+      "class": "Enforcer",
+      "guild": "에스파다",
       "ranking": 13
     },
     {
@@ -30253,9 +30253,9 @@
       "world": "11-3",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R3",
-      "name": "매실",
+      "name": "사가미오노",
       "level": 86,
-      "grade": 21,
+      "grade": 20,
       "class": "Enforcer",
       "guild": "일본",
       "ranking": 50
@@ -30264,9 +30264,9 @@
       "world": "11-3",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R3",
-      "name": "사가미오노",
+      "name": "매실",
       "level": 86,
-      "grade": 20,
+      "grade": 21,
       "class": "Enforcer",
       "guild": "일본",
       "ranking": 51
@@ -30308,22 +30308,22 @@
       "world": "11-3",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R3",
-      "name": "사이타마",
+      "name": "이그리트",
       "level": 86,
       "grade": 20,
-      "class": "Enforcer",
-      "guild": "일본",
+      "class": "RuneScribe",
+      "guild": "태양",
       "ranking": 55
     },
     {
       "world": "11-3",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R3",
-      "name": "이그리트",
+      "name": "사이타마",
       "level": 86,
       "grade": 20,
-      "class": "RuneScribe",
-      "guild": "태양",
+      "class": "Enforcer",
+      "guild": "일본",
       "ranking": 56
     },
     {
@@ -30352,22 +30352,22 @@
       "world": "11-3",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R3",
-      "name": "아오모리",
+      "name": "클레이룬",
       "level": 86,
       "grade": 20,
-      "class": "RuneScribe",
-      "guild": "일본",
+      "class": "Enforcer",
+      "guild": "HERO",
       "ranking": 59
     },
     {
       "world": "11-3",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R3",
-      "name": "클레이룬",
+      "name": "아오모리",
       "level": 86,
       "grade": 20,
-      "class": "Enforcer",
-      "guild": "HERO",
+      "class": "RuneScribe",
+      "guild": "일본",
       "ranking": 60
     },
     {
@@ -31144,22 +31144,22 @@
       "world": "11-4",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R4",
-      "name": "강푸린",
+      "name": "강속구",
       "level": 93,
       "grade": 26,
-      "class": "RuneScribe",
-      "guild": "기타",
+      "class": "IncenseArcher",
+      "guild": "보컬",
       "ranking": 31
     },
     {
       "world": "11-4",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R4",
-      "name": "강속구",
+      "name": "강푸린",
       "level": 93,
       "grade": 26,
-      "class": "IncenseArcher",
-      "guild": "보컬",
+      "class": "RuneScribe",
+      "guild": "기타",
       "ranking": 32
     },
     {
@@ -31221,22 +31221,22 @@
       "world": "11-4",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R4",
-      "name": "김삐뚤",
+      "name": "강동빈",
       "level": 93,
       "grade": 26,
-      "class": "IncenseArcher",
-      "guild": "베이스",
+      "class": "RuneScribe",
+      "guild": "기타",
       "ranking": 38
     },
     {
       "world": "11-4",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R4",
-      "name": "강동빈",
+      "name": "김삐뚤",
       "level": 93,
       "grade": 26,
-      "class": "RuneScribe",
-      "guild": "기타",
+      "class": "IncenseArcher",
+      "guild": "베이스",
       "ranking": 39
     },
     {
@@ -31298,23 +31298,12 @@
       "world": "11-4",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R4",
-      "name": "강펀치",
-      "level": 93,
-      "grade": 26,
-      "class": "AbyssRevenant",
-      "guild": "기타",
-      "ranking": 45
-    },
-    {
-      "world": "11-4",
-      "world_group_id": "LIVE_W11",
-      "world_id": "LIVE_W11_R4",
       "name": "하트",
       "level": 93,
       "grade": 26,
       "class": "Enforcer",
       "guild": "베이스",
-      "ranking": 46
+      "ranking": 45
     },
     {
       "world": "11-4",
@@ -31324,6 +31313,17 @@
       "level": 93,
       "grade": 26,
       "class": "IncenseArcher",
+      "guild": "기타",
+      "ranking": 46
+    },
+    {
+      "world": "11-4",
+      "world_group_id": "LIVE_W11",
+      "world_id": "LIVE_W11_R4",
+      "name": "강펀치",
+      "level": 93,
+      "grade": 26,
+      "class": "AbyssRevenant",
       "guild": "기타",
       "ranking": 47
     },
@@ -31573,22 +31573,22 @@
       "world": "11-4",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R4",
-      "name": "강매일",
+      "name": "청초",
       "level": 93,
-      "grade": 26,
-      "class": "IncenseArcher",
-      "guild": "기타",
+      "grade": 24,
+      "class": "RuneScribe",
+      "guild": "shadow",
       "ranking": 70
     },
     {
       "world": "11-4",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R4",
-      "name": "청초",
+      "name": "강매일",
       "level": 93,
-      "grade": 24,
-      "class": "RuneScribe",
-      "guild": "shadow",
+      "grade": 26,
+      "class": "IncenseArcher",
+      "guild": "기타",
       "ranking": 71
     },
     {
@@ -31628,23 +31628,12 @@
       "world": "11-4",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R4",
-      "name": "강로운",
-      "level": 92,
-      "grade": 26,
-      "class": "WildWarrior",
-      "guild": "기타",
-      "ranking": 75
-    },
-    {
-      "world": "11-4",
-      "world_group_id": "LIVE_W11",
-      "world_id": "LIVE_W11_R4",
       "name": "피카츄",
       "level": 92,
       "grade": 24,
       "class": "IncenseArcher",
       "guild": "shadow",
-      "ranking": 76
+      "ranking": 75
     },
     {
       "world": "11-4",
@@ -31655,6 +31644,17 @@
       "grade": 25,
       "class": "WildWarrior",
       "guild": "베이스",
+      "ranking": 76
+    },
+    {
+      "world": "11-4",
+      "world_group_id": "LIVE_W11",
+      "world_id": "LIVE_W11_R4",
+      "name": "강로운",
+      "level": 92,
+      "grade": 26,
+      "class": "WildWarrior",
+      "guild": "기타",
       "ranking": 77
     },
     {
@@ -31716,7 +31716,7 @@
       "world": "11-4",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R4",
-      "name": "힐숭이",
+      "name": "쌩얼",
       "level": 92,
       "grade": 26,
       "class": "RuneScribe",
@@ -31727,7 +31727,7 @@
       "world": "11-4",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R4",
-      "name": "쌩얼",
+      "name": "힐숭이",
       "level": 92,
       "grade": 26,
       "class": "RuneScribe",
@@ -31760,22 +31760,22 @@
       "world": "11-4",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R4",
-      "name": "민요",
+      "name": "통감자",
       "level": 92,
       "grade": 25,
-      "class": "Enforcer",
-      "guild": "병원",
+      "class": "IncenseArcher",
+      "guild": "베이스",
       "ranking": 87
     },
     {
       "world": "11-4",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R4",
-      "name": "통감자",
+      "name": "민요",
       "level": 92,
       "grade": 25,
-      "class": "IncenseArcher",
-      "guild": "베이스",
+      "class": "Enforcer",
+      "guild": "병원",
       "ranking": 88
     },
     {
@@ -31804,7 +31804,7 @@
       "world": "11-4",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R4",
-      "name": "강화살또흘림",
+      "name": "강성죠리퐁",
       "level": 92,
       "grade": 26,
       "class": "IncenseArcher",
@@ -31815,7 +31815,7 @@
       "world": "11-4",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R4",
-      "name": "강성죠리퐁",
+      "name": "강화살또흘림",
       "level": 92,
       "grade": 26,
       "class": "IncenseArcher",
@@ -32552,22 +32552,22 @@
       "world": "11-5",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R5",
-      "name": "봉창몬",
+      "name": "인연",
       "level": 92,
       "grade": 24,
-      "class": "IncenseArcher",
-      "guild": "신라면",
+      "class": "AbyssRevenant",
+      "guild": "잡동사니",
       "ranking": 59
     },
     {
       "world": "11-5",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R5",
-      "name": "인연",
+      "name": "봉창몬",
       "level": 92,
       "grade": 24,
-      "class": "AbyssRevenant",
-      "guild": "잡동사니",
+      "class": "IncenseArcher",
+      "guild": "신라면",
       "ranking": 60
     },
     {
@@ -32651,22 +32651,22 @@
       "world": "11-5",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R5",
-      "name": "유주",
+      "name": "인노몬",
       "level": 92,
-      "grade": 24,
-      "class": "Enforcer",
-      "guild": "수호",
+      "grade": 23,
+      "class": "IncenseArcher",
+      "guild": "진라면",
       "ranking": 68
     },
     {
       "world": "11-5",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R5",
-      "name": "인노몬",
+      "name": "유주",
       "level": 92,
-      "grade": 23,
-      "class": "IncenseArcher",
-      "guild": "진라면",
+      "grade": 24,
+      "class": "Enforcer",
+      "guild": "수호",
       "ranking": 69
     },
     {
@@ -32728,22 +32728,22 @@
       "world": "11-5",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R5",
-      "name": "죽빵몬",
+      "name": "연탁",
       "level": 92,
-      "grade": 24,
-      "class": "RuneScribe",
-      "guild": "진라면",
+      "grade": 25,
+      "class": "Enforcer",
+      "guild": "잡동사니",
       "ranking": 75
     },
     {
       "world": "11-5",
       "world_group_id": "LIVE_W11",
       "world_id": "LIVE_W11_R5",
-      "name": "연탁",
+      "name": "죽빵몬",
       "level": 92,
-      "grade": 25,
-      "class": "Enforcer",
-      "guild": "잡동사니",
+      "grade": 24,
+      "class": "RuneScribe",
+      "guild": "진라면",
       "ranking": 76
     },
     {
@@ -33553,22 +33553,22 @@
       "world": "12-1",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R1",
-      "name": "nabizam",
+      "name": "데이다라",
       "level": 88,
-      "grade": 21,
-      "class": "MirageBlade",
-      "guild": "아카츠키",
+      "grade": 22,
+      "class": "SolarSentinel",
+      "guild": "시간이약",
       "ranking": 50
     },
     {
       "world": "12-1",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R1",
-      "name": "데이다라",
+      "name": "nabizam",
       "level": 88,
-      "grade": 22,
-      "class": "SolarSentinel",
-      "guild": "시간이약",
+      "grade": 21,
+      "class": "MirageBlade",
+      "guild": "아카츠키",
       "ranking": 51
     },
     {
@@ -34004,22 +34004,22 @@
       "world": "12-1",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R1",
-      "name": "은하수방랑자",
+      "name": "더운하루",
       "level": 85,
       "grade": 20,
-      "class": "RuneScribe",
-      "guild": "레인",
+      "class": "Enforcer",
+      "guild": "하이방가",
       "ranking": 91
     },
     {
       "world": "12-1",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R1",
-      "name": "더운하루",
+      "name": "은하수방랑자",
       "level": 85,
       "grade": 20,
-      "class": "Enforcer",
-      "guild": "하이방가",
+      "class": "RuneScribe",
+      "guild": "레인",
       "ranking": 92
     },
     {
@@ -34235,10 +34235,10 @@
       "world": "12-2",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R2",
-      "name": "십자가든스님",
+      "name": "상태빡큐",
       "level": 92,
-      "grade": 25,
-      "class": "SolarSentinel",
+      "grade": 24,
+      "class": "Enforcer",
       "guild": "냐옹",
       "ranking": 12
     },
@@ -34246,10 +34246,10 @@
       "world": "12-2",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R2",
-      "name": "상태빡큐",
+      "name": "십자가든스님",
       "level": 92,
-      "grade": 24,
-      "class": "Enforcer",
+      "grade": 25,
+      "class": "SolarSentinel",
       "guild": "냐옹",
       "ranking": 13
     },
@@ -34576,12 +34576,23 @@
       "world": "12-2",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R2",
+      "name": "페니",
+      "level": 90,
+      "grade": 23,
+      "class": "AbyssRevenant",
+      "guild": "킹덤",
+      "ranking": 43
+    },
+    {
+      "world": "12-2",
+      "world_group_id": "LIVE_W12",
+      "world_id": "LIVE_W12_R2",
       "name": "권후추",
       "level": 90,
       "grade": 22,
       "class": "Enforcer",
       "guild": "땡초",
-      "ranking": 43
+      "ranking": 44
     },
     {
       "world": "12-2",
@@ -34591,17 +34602,6 @@
       "level": 90,
       "grade": 22,
       "class": "Enforcer",
-      "guild": "킹덤",
-      "ranking": 44
-    },
-    {
-      "world": "12-2",
-      "world_group_id": "LIVE_W12",
-      "world_id": "LIVE_W12_R2",
-      "name": "페니",
-      "level": 90,
-      "grade": 23,
-      "class": "AbyssRevenant",
       "guild": "킹덤",
       "ranking": 45
     },
@@ -34939,22 +34939,22 @@
       "world": "12-2",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R2",
-      "name": "키미",
+      "name": "푸름푸름",
       "level": 88,
-      "grade": 22,
+      "grade": 21,
       "class": "SolarSentinel",
-      "guild": "악마",
+      "guild": "지능",
       "ranking": 76
     },
     {
       "world": "12-2",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R2",
-      "name": "푸름푸름",
+      "name": "키미",
       "level": 88,
-      "grade": 21,
+      "grade": 22,
       "class": "SolarSentinel",
-      "guild": "지능",
+      "guild": "악마",
       "ranking": 77
     },
     {
@@ -34983,23 +34983,12 @@
       "world": "12-2",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R2",
-      "name": "지평선",
-      "level": 88,
-      "grade": 22,
-      "class": "Enforcer",
-      "guild": "냐옹",
-      "ranking": 80
-    },
-    {
-      "world": "12-2",
-      "world_group_id": "LIVE_W12",
-      "world_id": "LIVE_W12_R2",
       "name": "바닷가사나이",
       "level": 88,
       "grade": 21,
       "class": "Enforcer",
       "guild": "지능",
-      "ranking": 81
+      "ranking": 80
     },
     {
       "world": "12-2",
@@ -35010,7 +34999,7 @@
       "grade": 22,
       "class": "MirageBlade",
       "guild": "땡초",
-      "ranking": 82
+      "ranking": 81
     },
     {
       "world": "12-2",
@@ -35021,7 +35010,7 @@
       "grade": 21,
       "class": "RuneScribe",
       "guild": "지능",
-      "ranking": 83
+      "ranking": 82
     },
     {
       "world": "12-2",
@@ -35032,7 +35021,7 @@
       "grade": 22,
       "class": "RuneScribe",
       "guild": "킹덤",
-      "ranking": 84
+      "ranking": 83
     },
     {
       "world": "12-2",
@@ -35043,6 +35032,17 @@
       "grade": 22,
       "class": "RuneScribe",
       "guild": "지능",
+      "ranking": 84
+    },
+    {
+      "world": "12-2",
+      "world_group_id": "LIVE_W12",
+      "world_id": "LIVE_W12_R2",
+      "name": "지평선",
+      "level": 88,
+      "grade": 22,
+      "class": "Enforcer",
+      "guild": "냐옹",
       "ranking": 85
     },
     {
@@ -35181,22 +35181,22 @@
       "world": "12-2",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R2",
-      "name": "제시카바알",
+      "name": "멘사",
       "level": 87,
-      "grade": 20,
-      "class": "RuneScribe",
-      "guild": null,
+      "grade": 21,
+      "class": "Enforcer",
+      "guild": "킹덤",
       "ranking": 98
     },
     {
       "world": "12-2",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R2",
-      "name": "멘사",
+      "name": "제시카바알",
       "level": 87,
-      "grade": 21,
-      "class": "Enforcer",
-      "guild": "킹덤",
+      "grade": 20,
+      "class": "RuneScribe",
+      "guild": null,
       "ranking": 99
     },
     {
@@ -35698,22 +35698,22 @@
       "world": "12-3",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R3",
-      "name": "로은",
+      "name": "쌍도",
       "level": 87,
       "grade": 22,
-      "class": "WildWarrior",
-      "guild": "무지개",
+      "class": "MirageBlade",
+      "guild": null,
       "ranking": 45
     },
     {
       "world": "12-3",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R3",
-      "name": "쌍도",
+      "name": "로은",
       "level": 87,
       "grade": 22,
-      "class": "MirageBlade",
-      "guild": null,
+      "class": "WildWarrior",
+      "guild": "무지개",
       "ranking": 46
     },
     {
@@ -36204,12 +36204,23 @@
       "world": "12-3",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R3",
+      "name": "자스민차",
+      "level": 83,
+      "grade": 20,
+      "class": "Enforcer",
+      "guild": "참이슬",
+      "ranking": 91
+    },
+    {
+      "world": "12-3",
+      "world_group_id": "LIVE_W12",
+      "world_id": "LIVE_W12_R3",
       "name": "별조각",
       "level": 83,
       "grade": 16,
       "class": "MirageBlade",
       "guild": "별의조각",
-      "ranking": 91
+      "ranking": 92
     },
     {
       "world": "12-3",
@@ -36220,17 +36231,6 @@
       "grade": 17,
       "class": "SolarSentinel",
       "guild": "페페",
-      "ranking": 92
-    },
-    {
-      "world": "12-3",
-      "world_group_id": "LIVE_W12",
-      "world_id": "LIVE_W12_R3",
-      "name": "자스민차",
-      "level": 83,
-      "grade": 20,
-      "class": "Enforcer",
-      "guild": "참이슬",
       "ranking": 93
     },
     {
@@ -36512,12 +36512,23 @@
       "world": "12-4",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R4",
+      "name": "도깨비주먹난타",
+      "level": 94,
+      "grade": 26,
+      "class": "WildWarrior",
+      "guild": "DOG",
+      "ranking": 19
+    },
+    {
+      "world": "12-4",
+      "world_group_id": "LIVE_W12",
+      "world_id": "LIVE_W12_R4",
       "name": "만피륭",
       "level": 94,
       "grade": 26,
       "class": "RuneScribe",
       "guild": "DOG",
-      "ranking": 19
+      "ranking": 20
     },
     {
       "world": "12-4",
@@ -36528,7 +36539,7 @@
       "grade": 26,
       "class": "WildWarrior",
       "guild": "DOG",
-      "ranking": 20
+      "ranking": 21
     },
     {
       "world": "12-4",
@@ -36539,7 +36550,7 @@
       "grade": 26,
       "class": "IncenseArcher",
       "guild": "DOG",
-      "ranking": 21
+      "ranking": 22
     },
     {
       "world": "12-4",
@@ -36549,17 +36560,6 @@
       "level": 94,
       "grade": 26,
       "class": "IncenseArcher",
-      "guild": "DOG",
-      "ranking": 22
-    },
-    {
-      "world": "12-4",
-      "world_group_id": "LIVE_W12",
-      "world_id": "LIVE_W12_R4",
-      "name": "도깨비주먹난타",
-      "level": 94,
-      "grade": 26,
-      "class": "WildWarrior",
       "guild": "DOG",
       "ranking": 23
     },
@@ -36776,22 +36776,22 @@
       "world": "12-4",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R4",
-      "name": "지나가던길지나가세요",
+      "name": "금별",
       "level": 93,
-      "grade": 26,
-      "class": "IncenseArcher",
-      "guild": "CAT",
+      "grade": 25,
+      "class": "WildWarrior",
+      "guild": "DOG",
       "ranking": 43
     },
     {
       "world": "12-4",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R4",
-      "name": "금별",
+      "name": "지나가던길지나가세요",
       "level": 93,
-      "grade": 25,
-      "class": "WildWarrior",
-      "guild": "DOG",
+      "grade": 26,
+      "class": "IncenseArcher",
+      "guild": "CAT",
       "ranking": 44
     },
     {
@@ -36831,22 +36831,22 @@
       "world": "12-4",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R4",
-      "name": "섭섭이",
+      "name": "투브",
       "level": 93,
       "grade": 26,
       "class": "IncenseArcher",
-      "guild": "DOG",
+      "guild": "CAT",
       "ranking": 48
     },
     {
       "world": "12-4",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R4",
-      "name": "투브",
+      "name": "섭섭이",
       "level": 93,
       "grade": 26,
       "class": "IncenseArcher",
-      "guild": "CAT",
+      "guild": "DOG",
       "ranking": 49
     },
     {
@@ -37007,10 +37007,10 @@
       "world": "12-4",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R4",
-      "name": "캣해일",
+      "name": "힐러리",
       "level": 93,
       "grade": 26,
-      "class": "WildWarrior",
+      "class": "RuneScribe",
       "guild": "CAT",
       "ranking": 64
     },
@@ -37018,10 +37018,10 @@
       "world": "12-4",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R4",
-      "name": "힐러리",
+      "name": "캣해일",
       "level": 93,
       "grade": 26,
-      "class": "RuneScribe",
+      "class": "WildWarrior",
       "guild": "CAT",
       "ranking": 65
     },
@@ -37249,22 +37249,22 @@
       "world": "12-4",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R4",
-      "name": "캣가오",
-      "level": 92,
+      "name": "미치광",
+      "level": 93,
       "grade": 25,
-      "class": "IncenseArcher",
-      "guild": "DOG",
+      "class": "Enforcer",
+      "guild": "FOX",
       "ranking": 86
     },
     {
       "world": "12-4",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R4",
-      "name": "깨비다깨비다",
+      "name": "캣가오",
       "level": 92,
       "grade": 25,
-      "class": "WildWarrior",
-      "guild": "도깨비불",
+      "class": "IncenseArcher",
+      "guild": "DOG",
       "ranking": 87
     },
     {
@@ -37282,12 +37282,23 @@
       "world": "12-4",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R4",
+      "name": "깨비다깨비다",
+      "level": 92,
+      "grade": 25,
+      "class": "WildWarrior",
+      "guild": "도깨비불",
+      "ranking": 89
+    },
+    {
+      "world": "12-4",
+      "world_group_id": "LIVE_W12",
+      "world_id": "LIVE_W12_R4",
       "name": "롱비치",
       "level": 92,
       "grade": 24,
       "class": "WildWarrior",
       "guild": "USA",
-      "ranking": 89
+      "ranking": 90
     },
     {
       "world": "12-4",
@@ -37298,7 +37309,7 @@
       "grade": 24,
       "class": "IncenseArcher",
       "guild": "USA",
-      "ranking": 90
+      "ranking": 91
     },
     {
       "world": "12-4",
@@ -37309,17 +37320,6 @@
       "grade": 25,
       "class": "RuneScribe",
       "guild": "도깨비불",
-      "ranking": 91
-    },
-    {
-      "world": "12-4",
-      "world_group_id": "LIVE_W12",
-      "world_id": "LIVE_W12_R4",
-      "name": "미치광",
-      "level": 92,
-      "grade": 25,
-      "class": "Enforcer",
-      "guild": "FOX",
       "ranking": 92
     },
     {
@@ -37337,22 +37337,22 @@
       "world": "12-4",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R4",
-      "name": "실이",
+      "name": "박아",
       "level": 92,
       "grade": 25,
-      "class": "Enforcer",
-      "guild": "CAT",
+      "class": "IncenseArcher",
+      "guild": "DOG",
       "ranking": 94
     },
     {
       "world": "12-4",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R4",
-      "name": "박아",
+      "name": "실이",
       "level": 92,
       "grade": 25,
-      "class": "IncenseArcher",
-      "guild": "DOG",
+      "class": "Enforcer",
+      "guild": "CAT",
       "ranking": 95
     },
     {
@@ -38350,7 +38350,7 @@
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R5",
       "name": "눈꽃비",
-      "level": 81,
+      "level": 82,
       "grade": 17,
       "class": "RuneScribe",
       "guild": "결사",
@@ -38382,22 +38382,22 @@
       "world": "12-5",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R5",
-      "name": "테라",
+      "name": "내꺼당",
       "level": 81,
-      "grade": 18,
+      "grade": 14,
       "class": "IncenseArcher",
-      "guild": "고주망태",
+      "guild": "Mevius",
       "ranking": 89
     },
     {
       "world": "12-5",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R5",
-      "name": "내꺼당",
+      "name": "테라",
       "level": 81,
-      "grade": 14,
+      "grade": 18,
       "class": "IncenseArcher",
-      "guild": "Mevius",
+      "guild": "고주망태",
       "ranking": 90
     },
     {
@@ -38448,22 +38448,22 @@
       "world": "12-5",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R5",
-      "name": "카코이",
+      "name": "피콜로",
       "level": 81,
-      "grade": 18,
-      "class": "AbyssRevenant",
-      "guild": null,
+      "grade": 17,
+      "class": "SolarSentinel",
+      "guild": "드래곤볼",
       "ranking": 95
     },
     {
       "world": "12-5",
       "world_group_id": "LIVE_W12",
       "world_id": "LIVE_W12_R5",
-      "name": "피콜로",
+      "name": "카코이",
       "level": 81,
-      "grade": 17,
-      "class": "SolarSentinel",
-      "guild": "드래곤볼",
+      "grade": 18,
+      "class": "AbyssRevenant",
+      "guild": null,
       "ranking": 96
     },
     {
